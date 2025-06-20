@@ -38,7 +38,7 @@ Your `KSS2` folder should look like this:
 
 ![KSS2Folder](https://github.com/user-attachments/assets/14c91616-038d-4200-998f-61d7afcf2de6)
 
-🧠 **Tip:** Install your KSS2 star systems *first*, before layering on other visual or gameplay mods (like EVE, Scatterer, Kerbalism, etc.).
+> 🧠 **Tip:** Install your KSS2 star systems *first*, before layering on other visual or gameplay mods (like EVE, Scatterer, Kerbalism, etc.).
 This helps avoid conflicts and makes troubleshooting much easier.
 
 ---
