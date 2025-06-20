@@ -21,4 +21,4 @@ Use the links below to navigate through the KSS2 documentation:
 - [Kerr Black Hole](#)
 - [Luhman 16 System](#)
 - [Sirius System](#)
-- [Kerbol System Additions](#)
+- [Kerbol System](#)
