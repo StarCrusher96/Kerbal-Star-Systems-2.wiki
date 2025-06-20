@@ -78,16 +78,16 @@ Install **all** of the following mods:
 
 Open `KSS2Settings.cfg` inside the `KSS2` folder to adjust gameplay settings.
 
-Here's a cleaned-up and user-friendly version of your `KSS2Settings.cfg` guide, rewritten to reflect the actual config options and descriptions:
-
 ### 🔧 Core Gameplay
 
 * `KerbolRevamp = True/False`
   Enables a revamped stock Kerbol system with new planets and moons.
+
   ⚠️ *May break saves using the default system.*
 
 * `HomeSwitch = False/Alva`
   Sets your starting planet: keep **Kerbin** or start on **Alva** (Nova Kirbani).
+
   ⚠️ *Not compatible with planet-altering mods.*
 
 * `DistanceFactor = 1`
