@@ -36,10 +36,10 @@ Your KSS2 install should look like this:
 Install **all** of the following:
 
 * 🔗 [Kopernicus](https://github.com/kopernicus/kopernicus/releases) *(v217 or newer)*
-* 🌌 [[KopernicusExpansion-ER](https://github.com/VabienArt/KopernicusExpansion-Continueder/releases)](https://github.com/VabienArt/KopernicusExpansion-Continueder/releases) *(for wormholes and FX)*
-* 🛠️ [[KSP Community Fixes](https://github.com/KSPModdingLibs/KSPCommunityFixes/releases)](https://github.com/KSPModdingLibs/KSPCommunityFixes/releases) *(patches core bugs)*
-* 🧩 [[NiakoUtils](https://github.com/pkmniako/Kopernicus_VertexMitchellNetravaliHeightMap/releases)](https://github.com/pkmniako/Kopernicus_VertexMitchellNetravaliHeightMap/releases) *(already bundled)*
-* 🌀 [[VertexHeightOblateAdvanced](https://github.com/jamespglaze/VertexHeightOblateAdvanced/releases)](https://github.com/jamespglaze/VertexHeightOblateAdvanced/releases) *(already bundled)*
+* 🌌 [KopernicusExpansion-ER](https://github.com/VabienArt/KopernicusExpansion-Continueder/releases) *(for wormholes and FX)*
+* 🛠️ [KSP Community Fixes](https://github.com/KSPModdingLibs/KSPCommunityFixes/releases) *(patches core bugs)*
+* 🧩 [NiakoUtils](https://github.com/pkmniako/Kopernicus_VertexMitchellNetravaliHeightMap/releases) *(already bundled)*
+* 🌀 [VertexHeightOblateAdvanced](https://github.com/jamespglaze/VertexHeightOblateAdvanced/releases) *(already bundled)*
 
 ---
 
