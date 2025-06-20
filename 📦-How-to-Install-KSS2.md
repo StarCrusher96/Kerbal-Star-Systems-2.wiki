@@ -10,22 +10,33 @@ Follow these steps to get **Kerbal Star Systems 2** up and running in your KSP i
 
 ---
 
+Sure — here’s a version where the instructions are smoothly integrated into the “Download KSS2” section **without calling it Step 1**, keeping the tone consistent with the rest of the guide:
+
+---
+
 ## 📁 Step 1: Download KSS2
 
-Remove any **older versions** of KSS2 or **Galaxies Unbound** before installing.
+Before installing, remove any **older versions** of KSS2 or **Galaxies Unbound** from your `GameData` folder.
 
-Install the following into your `GameData` folder:
+Download the following `.zip` files:
 
 * `KSS2_Core.zip`
-* Your selected systems (e.g. `SystemAlphaCentauri`, `SystemLuhman16`, etc.)
+* One or more system packs (e.g. `SystemAlphaCentauri`, `SystemLuhman16`, etc.)
 * *(Optional)* `ContractPack.zip` for career contracts
+
+Each `.zip` contains a `GameData` folder. To install:
+
+1. Open the `.zip` files and drag the contents of each `GameData` into your main `Kerbal Space Program/GameData` directory.
+2. All files will merge into **one unified `KSS2` folder**.
+
+> ✅ You should see only **one `KSS2` folder** in `GameData` — no separate `KSS2_Core`, `KSS2_AlphaCentauri`, etc.
+> ❌ Do **not** install multiple KSS2-related folders side by side.
 
 Your KSS2 install should look like this:
 
-![Schermafbeelding 2025-06-20 092421](https://github.com/user-attachments/assets/14c91616-038d-4200-998f-61d7afcf2de6)
+![KSS2Folder](https://github.com/user-attachments/assets/14c91616-038d-4200-998f-61d7afcf2de6)
 
-
-> ✅ Tip: KSS2 supports **Volumetric EVE** only. Legacy EVE is not compatible.
+> 💡 **Tip:** KSS2 supports **Volumetric EVE** only. Legacy EVE is not compatible.
 
 ---
 
