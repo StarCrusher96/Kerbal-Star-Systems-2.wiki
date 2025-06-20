@@ -50,18 +50,18 @@ Install **all** of the following:
 
 ### 🔱 Core Visual Mods *(Recommended)*
 
-* ☁️ **[[Volumetric EVE](https://www.patreon.com/c/blackrack/posts)](https://www.patreon.com/c/blackrack/posts)** – Clouds, auroras, geysers *(paid mod)*
-* 🌅 **[[Scatterer](https://github.com/LGhassen/Scatterer/releases)](https://github.com/LGhassen/Scatterer/releases)** – Atmospheres, ocean shaders
-* 🪨 **[[Parallax Continued](https://github.com/Gameslinx/Parallax-Continued/releases/tag/1.0.1)](https://github.com/Gameslinx/Parallax-Continued/releases/tag/1.0.1)** – 3D terrain, tessellation *(strongly recommended)*
+* ☁️ **[Volumetric EVE](https://www.patreon.com/c/blackrack/posts)** – Volumetric clouds, auroras, and geysers *(paid mod)*
+* 🌅 **[Scatterer](https://github.com/LGhassen/Scatterer/releases)** – Atmospheric scattering and ocean shaders
+* 🪨 **[Parallax Continued](https://github.com/Gameslinx/Parallax-Continued/releases/tag/1.0.1)** – High-detail terrain with tessellation and scatters *(strongly recommended)*
 
 ### ✨ Optional Enhancements
 
-* 🌌 [[Singularity](https://github.com/LGhassen/Singularity)](https://github.com/LGhassen/Singularity) – Black hole & wormhole FX
-* 🔥 [[Firefly](https://spacedock.info/mod/3813/Firefly)](https://spacedock.info/mod/3813/Firefly) – Realistic re-entry effects
-* 🌠 [[INSTANTIATOR](https://github.com/TheWhiteGuardian/Unofficial_INSTANTIATOR)](https://github.com/TheWhiteGuardian/Unofficial_INSTANTIATOR) – Pulsar visuals
-* 🔭 [[Distant Object Enhancement](https://github.com/net-lisias-ksp/DistantObject)](https://github.com/net-lisias-ksp/DistantObject) – Distant planet rendering *(optional if using Scatterer)*
-* ✨ [[PlanetShine](https://forum.kerbalspaceprogram.com/topic/173138)](https://forum.kerbalspaceprogram.com/topic/173138) – Ambient lighting
-* 💡 [[Deferred Rendering](https://github.com/LGhassen/Deferred/releases/tag/1.2.6.0)](https://github.com/LGhassen/Deferred/releases/tag/1.2.6.0) – Optional lighting/performance boost
+* 🌌 **[Singularity](https://github.com/LGhassen/Singularity)** – Visuals for black holes and wormholes
+* 🔥 **[Firefly](https://spacedock.info/mod/3813/Firefly)** – Realistic re-entry visual effects
+* 🌠 **[INSTANTIATOR](https://github.com/TheWhiteGuardian/Unofficial_INSTANTIATOR)** – Pulsar effects
+* 🔭 **[Distant Object Enhancement](https://github.com/net-lisias-ksp/DistantObject)** – Visibility of distant planets/moons *(redundant if using Scatterer)*
+* ✨ **[PlanetShine](https://forum.kerbalspaceprogram.com/topic/173138)** – Ambient light and glow from nearby bodies
+* 💡 **[Deferred Rendering](https://github.com/LGhassen/Deferred/releases/tag/1.2.6.0)** – Improves shader performance and lighting *(optional)*
 
 ---
 
