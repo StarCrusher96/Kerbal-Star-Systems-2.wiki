@@ -34,7 +34,7 @@ Each `.zip` contains a `GameData` folder. To install:
 > ❌ Do **not** leave folders like `KSS2_Core`, `SystemAlphaCentauri`, etc., as separate entries.  
 > Everything should be merged inside `GameData/KSS2`.
 
-Your `GameData` folder should look like this:
+Your `KSS2` folder should look like this:
 
 ![KSS2Folder](https://github.com/user-attachments/assets/14c91616-038d-4200-998f-61d7afcf2de6)
 
