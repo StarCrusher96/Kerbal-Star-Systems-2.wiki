@@ -80,7 +80,7 @@ Open `KSS2Settings.cfg` inside the `KSS2` folder to adjust gameplay settings.
 
 Here's a cleaned-up and user-friendly version of your `KSS2Settings.cfg` guide, rewritten to reflect the actual config options and descriptions:
 
-# 🔧 Core Gameplay
+### 🔧 Core Gameplay
 
 * `KerbolRevamp = True/False`
   Enables a revamped stock Kerbol system with new planets and moons.
@@ -99,7 +99,7 @@ Here's a cleaned-up and user-friendly version of your `KSS2Settings.cfg` guide, 
   Requires: **Sigma Dimensions**
   Options: `1` *(stock)*, `2.5`, `10`
 
-## 🌍 Expansions
+### 🌍 Expansions
 
 *Require the Alpha Centauri system to be installed.*
 
@@ -123,7 +123,7 @@ Here's a cleaned-up and user-friendly version of your `KSS2Settings.cfg` guide, 
 * `StockIcons = True/False`
   Enables KSS2’s custom icons in map view.
 
-## 🛰️ Space Features
+### 🛰️ Space Features
 
 * `Wormholes = True/False`
   Activates the interstellar wormhole travel network.
@@ -137,12 +137,12 @@ Here's a cleaned-up and user-friendly version of your `KSS2Settings.cfg` guide, 
 * `Exotics = True/False`
   Unlocks rare and extreme challenges in special systems.
 
-## 📡 CommNet Support
+### 📡 CommNet Support
 
 * `InterstellarCommNet = True/False`
   Adds relay stations for cross-system communication.
 
-# ☄️ Asteroids
+### ☄️ Asteroids
 
 * `SunAsteroids = True/False`
   Enables asteroid belts in the **Kerbol system**.
