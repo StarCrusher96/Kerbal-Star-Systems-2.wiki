@@ -14,7 +14,7 @@ Follow these steps to get **Kerbal Star Systems 2** up and running in your KSP i
 
 Before installing, remove any **older versions** of `KSS2` or `Galaxies Unbound` from your `GameData` folder.
 
-Download the following `.zip` files from the [KSS2 GitHub](https://github.com/StarCrusher96/Kerbal-Star-Systems-2) or via Discord:
+Download the following `.zip` files from the [KSS2 GitHub](https://github.com/StarCrusher96/Kerbal-Star-Systems-2/releases) or via Discord:
 
 * `KSS2_Core.zip`  
 * One or more system packs (e.g. `SystemAlphaCentauri`, `SystemLuhman16`, etc.)  
