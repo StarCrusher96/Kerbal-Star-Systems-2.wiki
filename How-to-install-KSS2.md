@@ -18,9 +18,9 @@ Remove any **older versions** of KSS2 or **Galaxies Unbound** before installing.
 
 Install the following into your `GameData` folder:
 
-* `KSS2_Core.2.0.zip`
+* `KSS2_Core.zip`
 * Your selected systems (e.g. `SystemAlphaCentauri`, `SystemLuhman16`, etc.)
-* *(Optional)* `ContractPack.2.0.zip` for career contracts
+* *(Optional)* `ContractPack.zip` for career contracts
 
 Your KSS2 install should look like this:
 
@@ -35,7 +35,7 @@ Your KSS2 install should look like this:
 
 Install **all** of the following:
 
-* 🔗 [[Kopernicus](https://github.com/kopernicus/kopernicus/releases)](https://github.com/kopernicus/kopernicus/releases) *(v217 or newer)*
+* 🔗 [Kopernicus](https://github.com/kopernicus/kopernicus/releases) *(v217 or newer)*
 * 🌌 [[KopernicusExpansion-ER](https://github.com/VabienArt/KopernicusExpansion-Continueder/releases)](https://github.com/VabienArt/KopernicusExpansion-Continueder/releases) *(for wormholes and FX)*
 * 🛠️ [[KSP Community Fixes](https://github.com/KSPModdingLibs/KSPCommunityFixes/releases)](https://github.com/KSPModdingLibs/KSPCommunityFixes/releases) *(patches core bugs)*
 * 🧩 [[NiakoUtils](https://github.com/pkmniako/Kopernicus_VertexMitchellNetravaliHeightMap/releases)](https://github.com/pkmniako/Kopernicus_VertexMitchellNetravaliHeightMap/releases) *(already bundled)*
