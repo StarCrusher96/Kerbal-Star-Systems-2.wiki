@@ -38,8 +38,6 @@ Your `GameData` folder should look like this:
 
 ![KSS2Folder](https://github.com/user-attachments/assets/14c91616-038d-4200-998f-61d7afcf2de6)
 
-> 💡 **Tip:** KSS2 supports **Volumetric EVE** only. Legacy EVE is not compatible.
-
 ---
 
 ## 🔗 Step 3: Install Required Dependencies
