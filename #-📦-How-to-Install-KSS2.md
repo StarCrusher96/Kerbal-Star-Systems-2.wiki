@@ -1,5 +1,3 @@
-# 📦 How to Install KSS2
-
 Follow these steps to get **Kerbal Star Systems 2** up and running in your KSP install.
 
 ---
