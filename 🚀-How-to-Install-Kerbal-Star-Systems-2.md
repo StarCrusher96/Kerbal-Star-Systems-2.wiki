@@ -1,40 +1,43 @@
-Follow these steps to get **Kerbal Star Systems 2** up and running in your KSP install.
+
+Follow these steps to get **KSS2** up and running in your Kerbal Space Program installation.
 
 ---
 
 ## 🖥️ System Requirements
 
-* **KSP Version**: `1.12.x`  
-* **RAM**: 16 GB minimum  
+* **KSP Version**: `1.12.x`
+* **RAM**: 16 GB minimum
 * **GPU**: 1–2 GB VRAM recommended
 
 ---
 
 ## 📁 Step 1: Download KSS2 Files
 
-Before installing, remove any **older versions** of `KSS2` or `Galaxies Unbound` from your `GameData` folder.
+> 🧼 Before installing, delete any **old versions** of `KSS2` or `Galaxies Unbound` from your `GameData` folder.
 
-Download the following `.zip` files from the [KSS2 GitHub](https://github.com/StarCrusher96/Kerbal-Star-Systems-2) or via Discord:
+Download the latest `.zip` files from the [[KSS2 GitHub](https://github.com/StarCrusher96/Kerbal-Star-Systems-2)](https://github.com/StarCrusher96/Kerbal-Star-Systems-2) or via the KSS2 Discord:
 
-* `KSS2_Core.zip`  
-* One or more system packs (e.g. `SystemAlphaCentauri`, `SystemLuhman16`, etc.)  
-* *(Optional)* `ContractPack.zip` for extra career contracts
+* `KSS2_Core.zip`
+* One or more system packs (e.g. `SystemAlphaCentauri`, `SystemLuhman16`, etc.)
+* *(Optional)* `ContractPack.zip` – Adds extra career-mode contracts
 
 ---
 
 ## 🗂️ Step 2: Install KSS2
 
-Each `.zip` contains a `GameData` folder. To install:
+Each `.zip` contains a `GameData` folder.
 
-1. Open each `.zip` and drag the **contents** of the `GameData` folder into your main `Kerbal Space Program/GameData` directory.  
-2. Let the files merge into **a single `KSS2` folder**.
+### To install:
 
-> ✅ You should end up with just one `KSS2` folder in `GameData`  
->  
-> ❌ Do **not** leave folders like `KSS2_Core`, `SystemAlphaCentauri`, etc., as separate entries.  
-> Everything should be merged inside `GameData/KSS2`.
+1. Open each `.zip`
+2. Drag the **contents** of the included `GameData` folder into your main `Kerbal Space Program/GameData` directory
+3. Merge all files into **one single `KSS2` folder**
 
-Your `GameData` folder should look like this:
+> ✅ Final result: only **one** folder named `KSS2` inside `GameData`
+>
+> ❌ Do **not** leave folders like `KSS2_Core`, `SystemAlphaCentauri`, etc., as separate entries.
+
+**Example folder layout:**
 
 ![KSS2Folder](https://github.com/user-attachments/assets/14c91616-038d-4200-998f-61d7afcf2de6)
 
@@ -44,131 +47,143 @@ Your `GameData` folder should look like this:
 
 Install **all** of the following mods:
 
-* 🔗 [Kopernicus](https://github.com/kopernicus/kopernicus/releases) *(v217 or newer)*  
-* 🌌 [KopernicusExpansion-ER](https://github.com/VabienArt/KopernicusExpansion-Continueder/releases) *(for wormholes and FX)*  
-* 🛠️ [KSP Community Fixes](https://github.com/KSPModdingLibs/KSPCommunityFixes/releases) *(patches core bugs)*  
-* 🧩 [NiakoUtils](https://github.com/pkmniako/Kopernicus_VertexMitchellNetravaliHeightMap/releases) *(already bundled)*  
-* 🌀 [VertexHeightOblateAdvanced](https://github.com/jamespglaze/VertexHeightOblateAdvanced/releases) *(already bundled)*
+* 🔗 [[Kopernicus](https://github.com/kopernicus/kopernicus/releases)](https://github.com/kopernicus/kopernicus/releases) – *(v217 or newer required)*
+* 🌌 [[KopernicusExpansion-ER](https://github.com/VabienArt/KopernicusExpansion-Continueder/releases)](https://github.com/VabienArt/KopernicusExpansion-Continueder/releases) – For wormholes and effects
+* 🛠️ [[KSP Community Fixes](https://github.com/KSPModdingLibs/KSPCommunityFixes/releases)](https://github.com/KSPModdingLibs/KSPCommunityFixes/releases) – Fixes core KSP bugs
+* 🧩 `NiakoUtils` – Already bundled with KSS2
+* 🌀 `VertexHeightOblateAdvanced` – Already bundled with KSS2
 
 ---
 
 ## 🌅 Step 4: Visual Enhancements *(Optional but Recommended)*
 
-> ⚠️ **Use Volumetric EVE only.**  
+> ⚠️ **Use only Volumetric EVE**
 > Do **not** install **Legacy EVE** or **EVE Redux** — they are incompatible and will break visuals.
 
 ### 🔱 Core Visual Mods
 
-* ☁️ [Volumetric EVE](https://www.patreon.com/c/blackrack/posts) – Volumetric clouds, auroras, geysers *(paid mod)*  
-* 🌅 [Scatterer](https://github.com/LGhassen/Scatterer/releases) – Atmospheric scattering and oceans  
-* 🪨 [Parallax Continued](https://github.com/Gameslinx/Parallax-Continued/releases/tag/1.0.1) – High-detail terrain and tessellation *(strongly recommended)*
+* ☁️ [[Volumetric EVE](https://www.patreon.com/c/blackrack/posts)](https://www.patreon.com/c/blackrack/posts) – Clouds, auroras, geysers *(paid mod)*
+* 🌅 [[Scatterer](https://github.com/LGhassen/Scatterer/releases)](https://github.com/LGhassen/Scatterer/releases) – Atmosphere and ocean effects
+* 🪨 [[Parallax Continued](https://github.com/Gameslinx/Parallax-Continued/releases/tag/1.0.1)](https://github.com/Gameslinx/Parallax-Continued/releases/tag/1.0.1) – High-detail terrain (strongly recommended)
 
 ### ✨ Optional Enhancements
 
-* 🌌 [Singularity](https://github.com/LGhassen/Singularity) – Visuals for black holes and wormholes  
-* 🔥 [Firefly](https://spacedock.info/mod/3813/Firefly) – Re-entry visual effects  
-* 🌠 [INSTANTIATOR](https://github.com/TheWhiteGuardian/Unofficial_INSTANTIATOR) – Pulsar effects 
-* 🔭 [Distant Object Enhancement](https://github.com/net-lisias-ksp/DistantObject) – Long-range object visibility (redundant with Scatterer)
-* ✨ [PlanetShine](https://forum.kerbalspaceprogram.com/topic/173138) – Adds glow from nearby planets/moons  
-* 💡 [Deferred Rendering](https://github.com/LGhassen/Deferred/releases/tag/1.2.6.0) – Enhanced lighting engine *(optional)*
+* 🌌 [[Singularity](https://github.com/LGhassen/Singularity)](https://github.com/LGhassen/Singularity) – Black hole and wormhole visuals
+* 🔥 [[Firefly](https://spacedock.info/mod/3813/Firefly)](https://spacedock.info/mod/3813/Firefly) – Re-entry effects
+* 🌠 [[INSTANTIATOR](https://github.com/TheWhiteGuardian/Unofficial_INSTANTIATOR)](https://github.com/TheWhiteGuardian/Unofficial_INSTANTIATOR) – Pulsar and exotic effects
+* 🔭 [[Distant Object Enhancement](https://github.com/net-lisias-ksp/DistantObject)](https://github.com/net-lisias-ksp/DistantObject) – Long-distance planet visibility *(optional)*
+* ✨ [[PlanetShine](https://forum.kerbalspaceprogram.com/topic/173138)](https://forum.kerbalspaceprogram.com/topic/173138) – Surface glow from nearby objects
+* 💡 [[Deferred Rendering](https://github.com/LGhassen/Deferred/releases/tag/1.2.6.0)](https://github.com/LGhassen/Deferred/releases/tag/1.2.6.0) – Optional lighting upgrade
 
 ---
 
 ## ⚙️ Step 5: Configure Your Experience
 
-Open `KSS2Settings.cfg` inside the `KSS2` folder to adjust gameplay settings.
-
-Here's a cleaned-up and user-friendly version of your `KSS2Settings.cfg` guide, rewritten to reflect the actual config options and descriptions:
+Open `KSS2Settings.cfg` located inside the `KSS2` folder to fine-tune your gameplay.
 
 ---
 
-## 🔧 Core Gameplay
+### 🔧 Core Gameplay Options
 
 * `KerbolRevamp = True/False`
-  Enables a revamped stock Kerbol system with new planets and moons.
-  ⚠️ *May break saves using the default system.*
+  Enable a revamped version of the stock Kerbol system
+  ⚠️ *May break existing saves*
 
 * `HomeSwitch = False/Alva`
-  Sets your starting planet: keep **Kerbin** or start on **Alva** (Nova Kirbani).
-  ⚠️ *Not compatible with planet-altering mods.*
+  Choose your starting planet: default **Kerbin** or **Alva** in Nova Kirbani
+  ⚠️ *Incompatible with other planet packs*
 
 * `DistanceFactor = 1`
-  Scales interstellar distances.
+  Interstellar distance multiplier
   Options: `0.5`, `1` *(default)*, `10`, `100`
 
 * `Rescale = 1`
-  Resizes planetary bodies.
-  Requires: **Sigma Dimensions**
-  Options: `1` *(stock)*, `2.5`, `10`
+  Rescale planets *(requires Sigma Dimensions)*
+  Options: `1`, `2.5`, `10`
 
-## 🌍 Expansions
+---
 
-*Require the Alpha Centauri system to be installed.*
+### 🌍 Expansion Settings
+
+*(Require Alpha Centauri installed)*
 
 * `PandorExpansion = True/False`
-  Adds **Pandor**, a lush habitable moon of Novin.
+  Adds **Pandor**, a lush moon of Novin
 
 * `HabitableProximaB = True/False`
-  Makes **Proxima b** a viable homeworld.
+  Makes **Proxima b** a playable starting world
 
-## 🎨 Visual & Aesthetic
+---
+
+### 🎨 Visual & Aesthetic Options
 
 * `StarProperties = Stock/Realistic`
-  Sets star sizes and visuals.
+  Choose star size realism
 
 * `DisableSkybox = True/False`
-  Enables or disables the custom KSS2 skybox.
+  Toggle KSS2’s custom skybox
 
 * `FlareOverride = True/False`
-  Replaces all other sunflares with KSS2’s own.
+  Replace all flares with KSS2’s visual style
 
 * `StockIcons = True/False`
-  Enables KSS2’s custom icons in map view.
+  Enable KSS2 custom map icons
 
-## 🛰️ Space Features
+---
+
+### 🛰️ Space Features
 
 * `Wormholes = True/False`
-  Activates the interstellar wormhole travel network.
+  Enables wormhole travel between systems
 
 * `KerbolWormhole = True/False`
-  Enables a wormhole linking **Kerbol** to **Alpha Centauri**.
+  Adds a wormhole between **Kerbol ↔ Alpha Centauri**
 
-* `Anomalies = True/False`
-  Adds hidden deep-space content *(requires Blueshift)*.
+* `Anomalies = True/False` *(requires Blueshift)*
+  Adds deep-space secrets
 
 * `Exotics = True/False`
-  Unlocks rare and extreme challenges in special systems.
+  Unlocks rare, exotic systems
 
-## 📡 CommNet Support
+---
+
+### 📡 CommNet Support
 
 * `InterstellarCommNet = True/False`
-  Adds relay stations for cross-system communication.
+  Adds deep space relay stations
 
-## ☄️ Asteroids
+---
+
+### ☄️ Asteroid Settings
 
 * `SunAsteroids = True/False`
-  Enables asteroid belts in the **Kerbol system**.
+  Enables asteroid belts around **Kerbol**
 
 * `ExtraSolarAsteroids = True/False`
-  Enables asteroid belts in **KSS2 systems**.
+  Enables asteroid belts in **KSS2 systems**
 
 ---
 
 ## 🧪 Known Issues
 
-* ❌ **Legacy EVE is not supported**  
-* ⚠️ **Maneuver Tool Bug** – KSP 1.12’s stock maneuver planner may break timewarp
+* ❌ **Legacy EVE is incompatible** – Do not install it
+* ⚠️ **Maneuver Tool Bug** – Stock maneuver planner may break timewarp
+  → Use [[KSP Community Fixes](https://github.com/KSPModdingLibs/KSPCommunityFixes)](https://github.com/KSPModdingLibs/KSPCommunityFixes)
 
-→ Use [KSP Community Fixes](https://github.com/KSPModdingLibs/KSPCommunityFixes)
+![CommunityFixes](https://raw.githubusercontent.com/KSPModdingLibs/KSPCommunityFixes/master/Screenshots/settings.gif)
 
-![screenshot](https://raw.githubusercontent.com/KSPModdingLibs/KSPCommunityFixes/master/Screenshots/settings.gif)
-
-* 🌑 **Dark Planet Bug** – Set *Texture Quality* to **Full** in KSP settings to avoid black planets
+* 🌑 **Black Planet Bug** – Set *Texture Quality* to **Full** in graphics settings
 
 ---
 
 ## 💬 Need Help?
 
-Join the [KSS2 Discord](https://discord.com/invite/8mKywDaujE) for support, bug reports, and development previews.
+Join the [[KSS2 Discord](https://discord.com/invite/8mKywDaujE)](https://discord.com/invite/8mKywDaujE) for:
+
+* 💡 Installation support
+* 🐛 Bug reporting
+* 🛠 Development previews
 
 ---
+
+Let me know if you want this formatted for a GitHub Wiki or Discord channel post!
