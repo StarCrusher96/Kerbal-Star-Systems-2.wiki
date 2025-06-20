@@ -88,7 +88,7 @@ Open `KSS2Settings.cfg` inside the `KSS2` folder to adjust gameplay settings.
 * `HomeSwitch = False/Alva`
   Sets your starting planet: keep **Kerbin** or start on **Alva** (Nova Kirbani).
 
-  ⚠️ *Not compatible with planet-altering mods.*
+  ⚠️ *Not compatible with stock-altering mods.*
 
 * `DistanceFactor = 1`
   Scales interstellar distances.
