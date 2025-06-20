@@ -109,7 +109,7 @@ Here's a cleaned-up and user-friendly version of your `KSS2Settings.cfg` guide, 
 * `HabitableProximaB = True/False`
   Makes **Proxima b** a viable homeworld.
 
-# 🎨 Visual & Aesthetic
+### 🎨 Visual & Aesthetic
 
 * `StarProperties = Stock/Realistic`
   Sets star sizes and visuals.
