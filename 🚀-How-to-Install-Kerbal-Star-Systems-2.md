@@ -80,9 +80,7 @@ Open `KSS2Settings.cfg` inside the `KSS2` folder to adjust gameplay settings.
 
 Here's a cleaned-up and user-friendly version of your `KSS2Settings.cfg` guide, rewritten to reflect the actual config options and descriptions:
 
----
-
-## 🔧 Core Gameplay
+# 🔧 Core Gameplay
 
 * `KerbolRevamp = True/False`
   Enables a revamped stock Kerbol system with new planets and moons.
@@ -111,7 +109,7 @@ Here's a cleaned-up and user-friendly version of your `KSS2Settings.cfg` guide, 
 * `HabitableProximaB = True/False`
   Makes **Proxima b** a viable homeworld.
 
-## 🎨 Visual & Aesthetic
+# 🎨 Visual & Aesthetic
 
 * `StarProperties = Stock/Realistic`
   Sets star sizes and visuals.
@@ -144,7 +142,7 @@ Here's a cleaned-up and user-friendly version of your `KSS2Settings.cfg` guide, 
 * `InterstellarCommNet = True/False`
   Adds relay stations for cross-system communication.
 
-## ☄️ Asteroids
+# ☄️ Asteroids
 
 * `SunAsteroids = True/False`
   Enables asteroid belts in the **Kerbol system**.
