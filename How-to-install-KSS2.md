@@ -97,14 +97,14 @@ Open the `KSS2Settings.cfg` inside the `KSS2` folder to customize gameplay.
 
 ## 🧪 Known Issues
 
-* **Legacy EVE is not supported**
-* **Maneuver Tool Bug** – Stock node planner can break scenes or timewarp
-  → Use [[KSP Community Fixes](https://github.com/KSPModdingLibs/KSPCommunityFixes)](https://github.com/KSPModdingLibs/KSPCommunityFixes)
+* **Legacy EVE is not supported**. Use **Volumetric EVE** only.
+* **Maneuver Tool Bug** – KSP 1.12’s stock planner can cause scene/timewarp issues.
 
-![settings](https://raw.githubusercontent.com/KSPModdingLibs/KSPCommunityFixes/master/Screenshots/settings.gif)
+  → Use [KSP Community Fixes](https://github.com/KSPModdingLibs/KSPCommunityFixes)
 
-* **Dark Planets?**
-  → Set **Texture Quality** to **Full** in graphics settings
+  ![screenshot](https://raw.githubusercontent.com/KSPModdingLibs/KSPCommunityFixes/master/Screenshots/settings.gif)
+
+* **Visual Tip** – Set *Texture Quality* to **Full** to avoid the 'dark planet' bug.
 
 ---
 
