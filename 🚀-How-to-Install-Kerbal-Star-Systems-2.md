@@ -82,12 +82,6 @@ Here's a cleaned-up and user-friendly version of your `KSS2Settings.cfg` guide, 
 
 ---
 
-# ⚙️ KSS2 Settings Guide
-
-Customize your **Kerbal Star Systems 2** experience by editing the `KSS2Settings.cfg` file in the `GameData/KSS2` folder.
-
----
-
 ## 🔧 Core Gameplay
 
 * `KerbolRevamp = True/False`
