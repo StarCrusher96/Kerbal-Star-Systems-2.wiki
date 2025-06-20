@@ -24,15 +24,8 @@ Install the following into your `GameData` folder:
 
 Your KSS2 install should look like this:
 
-```
-GameData/
-├── KSS2/
-├── SystemAlphaCentauri/
-├── SystemLuhman16/
-├── ContractPacks/        ← optional
-├── Kopernicus/
-├── [dependencies...]
-```
+![Schermafbeelding 2025-06-20 092421](https://github.com/user-attachments/assets/14c91616-038d-4200-998f-61d7afcf2de6)
+
 
 > ✅ Tip: KSS2 supports **Volumetric EVE** only. Legacy EVE is not compatible.
 
