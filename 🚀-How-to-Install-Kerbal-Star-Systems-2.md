@@ -67,8 +67,8 @@ Install **all** of the following mods:
 
 * 🌌 [Singularity](https://github.com/LGhassen/Singularity) – Visuals for black holes and wormholes  
 * 🔥 [Firefly](https://spacedock.info/mod/3813/Firefly) – Re-entry visual effects  
-* 🌠 [INSTANTIATOR](https://github.com/TheWhiteGuardian/Unofficial_INSTANTIATOR) – Pulsar and custom FX  
-* 🔭 [Distant Object Enhancement](https://github.com/net-lisias-ksp/DistantObject) – Long-range object visibility  
+* 🌠 [INSTANTIATOR](https://github.com/TheWhiteGuardian/Unofficial_INSTANTIATOR) – Pulsar effects 
+* 🔭 [Distant Object Enhancement](https://github.com/net-lisias-ksp/DistantObject) – Long-range object visibility (redundant with Scatterer)
 * ✨ [PlanetShine](https://forum.kerbalspaceprogram.com/topic/173138) – Adds glow from nearby planets/moons  
 * 💡 [Deferred Rendering](https://github.com/LGhassen/Deferred/releases/tag/1.2.6.0) – Enhanced lighting engine *(optional)*
 
@@ -78,29 +78,85 @@ Install **all** of the following mods:
 
 Open `KSS2Settings.cfg` inside the `KSS2` folder to adjust gameplay settings.
 
-### 🔧 Core Options
+Here's a cleaned-up and user-friendly version of your `KSS2Settings.cfg` guide, rewritten to reflect the actual config options and descriptions:
 
-* `KerbolRevamp = True/False` – Revamps the stock system *(in development)*  
-* `HomeSwitch = True/False` – Sets **Alva** as the starting planet  
-* `DistanceFactor = 1` – Changes system spacing (e.g. `0.5`, `10`, etc.)  
-* `Rescale = 1` – Planet size/rescale factor *(requires Sigma Dimensions)*
+---
 
-### 🌍 Expansions
+# ⚙️ KSS2 Settings Guide
 
-* `PandorExpansion = True/False` – Adds **Pandor**, a habitable moon  
-* `HabitableProximaB = True/False` – Makes **Proxima b** a playable homeworld
+Customize your **Kerbal Star Systems 2** experience by editing the `KSS2Settings.cfg` file in the `GameData/KSS2` folder.
 
-### 🛰️ Gameplay Features
+---
 
-* `Wormholes = True/False` – Enables interstellar travel  
-* `KerbolWormhole = True/False` – Connects **Kerbol ↔ Alpha Centauri**  
-* `Anomalies = True/False` – Unlocks deep-space mysteries *(requires Blueshift)*  
-* `Exotics = True/False` – Adds rare and extreme systems  
-* `SunAsteroids / ExtraSolarAsteroids = True/False` – Enables asteroid belts
+## 🔧 Core Gameplay
 
-### 📡 CommNet Support
+* `KerbolRevamp = True/False`
+  Enables a revamped stock Kerbol system with new planets and moons.
+  ⚠️ *May break saves using the default system.*
 
-* `InterstellarCommNet = True/False` – Adds long-distance relay functionality
+* `HomeSwitch = False/Alva`
+  Sets your starting planet: keep **Kerbin** or start on **Alva** (Nova Kirbani).
+  ⚠️ *Not compatible with planet-altering mods.*
+
+* `DistanceFactor = 1`
+  Scales interstellar distances.
+  Options: `0.5`, `1` *(default)*, `10`, `100`
+
+* `Rescale = 1`
+  Resizes planetary bodies.
+  Requires: **Sigma Dimensions**
+  Options: `1` *(stock)*, `2.5`, `10`
+
+## 🌍 Expansions
+
+*Require the Alpha Centauri system to be installed.*
+
+* `PandorExpansion = True/False`
+  Adds **Pandor**, a lush habitable moon of Novin.
+
+* `HabitableProximaB = True/False`
+  Makes **Proxima b** a viable homeworld.
+
+## 🎨 Visual & Aesthetic
+
+* `StarProperties = Stock/Realistic`
+  Sets star sizes and visuals.
+
+* `DisableSkybox = True/False`
+  Enables or disables the custom KSS2 skybox.
+
+* `FlareOverride = True/False`
+  Replaces all other sunflares with KSS2’s own.
+
+* `StockIcons = True/False`
+  Enables KSS2’s custom icons in map view.
+
+## 🛰️ Space Features
+
+* `Wormholes = True/False`
+  Activates the interstellar wormhole travel network.
+
+* `KerbolWormhole = True/False`
+  Enables a wormhole linking **Kerbol** to **Alpha Centauri**.
+
+* `Anomalies = True/False`
+  Adds hidden deep-space content *(requires Blueshift)*.
+
+* `Exotics = True/False`
+  Unlocks rare and extreme challenges in special systems.
+
+## 📡 CommNet Support
+
+* `InterstellarCommNet = True/False`
+  Adds relay stations for cross-system communication.
+
+## ☄️ Asteroids
+
+* `SunAsteroids = True/False`
+  Enables asteroid belts in the **Kerbol system**.
+
+* `ExtraSolarAsteroids = True/False`
+  Enables asteroid belts in **KSS2 systems**.
 
 ---
 
