@@ -109,6 +109,9 @@ Open `KSS2Settings.cfg` inside the `KSS2` folder to adjust gameplay settings.
 * `PandorExpansion = True/False`
   Adds **Pandor**, a lush habitable moon of Novin.
 
+* `BlaloExpansion = True/False`
+  Adds the iconic **Blalo**, now a polluted, ancient world.
+
 * `HabitableProximaB = True/False`
   Makes **Proxima b** a viable homeworld.
 
