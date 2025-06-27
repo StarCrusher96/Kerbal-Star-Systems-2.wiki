@@ -16,9 +16,9 @@ Use the links below to navigate through the KSS2 documentation:
 
 ### 🌍 Star System Index *(coming soon)*
 
-- [Alpha Centauri System](#)
 - [Aethera System](#)
-- [Kerr Black Hole](#)
+- [Alpha Centauri System](#)
 - [Luhman 16 System](#)
 - [Sirius System](#)
+- [Kerr Black Hole](#)
 - [Kerbol System](#)
