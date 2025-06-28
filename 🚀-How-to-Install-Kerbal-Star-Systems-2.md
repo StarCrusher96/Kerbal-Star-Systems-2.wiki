@@ -56,6 +56,7 @@ Install **all** of the following mods:
 * 🛠️ [KSP Community Fixes](https://github.com/KSPModdingLibs/KSPCommunityFixes/releases) *(patches core bugs)*  
 * 🧩 [NiakoUtils](https://github.com/pkmniako/Kopernicus_VertexMitchellNetravaliHeightMap/releases) *(already bundled)*  
 * 🌀 [VertexHeightOblateAdvanced](https://github.com/jamespglaze/VertexHeightOblateAdvanced/releases) *(already bundled)*
+* 🌀 [VertexColorMapEmissive](https://github.com/jamespglaze/VertexColorMapEmissive/releases/tag/v1.1.0) *(already bundled)*
 
 ---
 
