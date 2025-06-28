@@ -54,9 +54,9 @@ Install **all** of the following mods:
 * 🔗 [Kopernicus](https://github.com/kopernicus/kopernicus/releases) *(v217 or newer)*  
 * 🌌 [KopernicusExpansion-ER](https://github.com/VabienArt/KopernicusExpansion-Continueder/releases) *(for wormholes and FX)*  
 * 🛠️ [KSP Community Fixes](https://github.com/KSPModdingLibs/KSPCommunityFixes/releases) *(patches core bugs)*  
-* 🧩 [NiakoUtils](https://github.com/pkmniako/Kopernicus_VertexMitchellNetravaliHeightMap/releases) *(already bundled)*  
-* 🌀 [VertexHeightOblateAdvanced](https://github.com/jamespglaze/VertexHeightOblateAdvanced/releases) *(already bundled)*
-* 🌀 [VertexColorMapEmissive](https://github.com/jamespglaze/VertexColorMapEmissive/releases/tag/v1.1.0) *(already bundled)*
+* 🧩 [NiakoUtils](https://github.com/pkmniako/Kopernicus_VertexMitchellNetravaliHeightMap/releases)  
+* 🌀 [VertexHeightOblateAdvanced](https://github.com/jamespglaze/VertexHeightOblateAdvanced/releases)
+* 🌀 [VertexColorMapEmissive](https://github.com/jamespglaze/VertexColorMapEmissive/releases/tag/v1.1.0)
 
 ---
 
