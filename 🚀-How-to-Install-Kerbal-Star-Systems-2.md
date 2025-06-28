@@ -161,6 +161,7 @@ Open `KSS2Settings.cfg` inside the `KSS2` folder to adjust gameplay settings.
 ## 🧪 Known Issues
 
 * ❌ **Legacy EVE is not supported**  
+* ⚠️ Green Flashes at Luhman 16 A & B – Caused by TUFX HDR. Disabling HDR in TUFX settings will fix it.
 * ⚠️ **Maneuver Tool Bug** – KSP 1.12’s stock maneuver planner may break timewarp
 
 → Use [KSP Community Fixes](https://github.com/KSPModdingLibs/KSPCommunityFixes)
