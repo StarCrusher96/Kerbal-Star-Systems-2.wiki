@@ -68,8 +68,21 @@ A ringed **super-Titan**, rich in **methane and ethane lakes**. The atmosphere i
 
 ---
 
+## ☄️ Minor Bodies
+
+### Aten
+A small, fast-moving comet that orbits deep within the inner system. Likely an old, fading body — still active but diminishing.
+
+### Phoibe
+A larger, more active comet with a dynamic coma and trailing debris stream. Also located in the inner regions, offering early science returns for brave probes.
+
+### Mork–Thus
+A fascinating **binary asteroid pair**, locked in mutual orbit. Their unusual shapes and close gravitational dance make them a perfect target for flybys, landers, or binary gravity studies.
+
+---
+
 ## 🛰️ Exploration Notes
 
-* Aethera is a showcase for **tidal locking**, **extremophile environments**, and **planetary diversity**.
-* Great for missions involving resource scanning, base building, extreme atmospheric entry, and long-term colonization.
-* Several planets and moons hint at **astrobiological interest**, especially Teshyr, Glacian and Iores.
+- Aethera is a showcase for **tidal locking**, **extremophile environments**, and **volatile-rich worlds**.
+- Ideal for testing new propulsion systems, long-term bases, or biological experiments in harsh conditions.
+- Diverse terrain and dynamic small bodies encourage advanced mission planning and orbital mechanics practice.
