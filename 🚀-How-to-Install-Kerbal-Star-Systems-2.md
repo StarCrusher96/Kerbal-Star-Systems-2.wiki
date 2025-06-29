@@ -19,7 +19,6 @@ Follow these steps to get **Kerbal Star Systems 2** up and running in your KSP i
 
 > 🛑 **Important:** KSS2 is not distributed via CKAN.  
 > Please do not redistribute or attempt to index this mod without permission. Manual installation ensures correct file handling and system compatibility.
-![No CKAN](https://img.shields.io/badge/CKAN-NOT%20SUPPORTED-red)
 
 ## 📁 Step 1: Download KSS2 Files
 
