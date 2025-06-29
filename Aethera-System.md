@@ -16,7 +16,9 @@ A dim M5-type red dwarf. Low radiation and tight orbital spacing allow for effic
 
 ### 1. **Surther**
 
-A tidally locked, heavily cratered world with a dramatic contrast between hemispheres. Some of its largest impact basins contain **active lava lakes**, making it a target for volcanology and thermal energy harvesting.
+A tidally locked, heavily cratered world. Some of its largest impact basins contain **active lava lakes**, making it a target for volcanology and thermal energy harvesting.
+
+![Kerbal Space Program Screenshot 2025 06 29 - 10 28 13 58](https://github.com/user-attachments/assets/69aaa0e8-fff4-443e-b03d-294ea818275b)
 
 ---
 
