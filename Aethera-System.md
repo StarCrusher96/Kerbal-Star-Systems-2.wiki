@@ -1,5 +1,3 @@
-# 🌠 Aethera System
-
 The **Aethera System** orbits a cool red dwarf star and is one of the closest and most compelling interstellar destinations in *Kerbal Star Systems 2*. Despite the star’s low luminosity, the system is packed with geologically and chemically active worlds, many of which hint at past or even present habitability.
 
 Short transfer windows, compact orbits, and complex surface environments make Aethera a prime candidate for both early and advanced interstellar missions.
