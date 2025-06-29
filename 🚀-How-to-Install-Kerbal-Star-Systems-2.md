@@ -28,6 +28,14 @@ Download the following `.zip` files from the [KSS2 GitHub](https://github.com/St
 
 ## 🗂️ Step 2: Install KSS2
 
+📺 Need help? This video shows how to install the `.zip` files properly:
+
+[![Watch the video](https://img.youtube.com/vi/FBqJF5BtcIE/0.jpg)](https://www.youtube.com/watch?v=FBqJF5BtcIE)
+
+> 🎥 **Video by [SPACEMAN_98](https://www.youtube.com/@SPACEMAN_98):** [KSS2 install Guide](https://www.youtube.com/watch?v=FBqJF5BtcIE)
+
+---
+
 Each `.zip` contains a `GameData` folder. To install:
 
 1. Open each `.zip` and drag the **contents** of the `GameData` folder into your main `Kerbal Space Program/GameData` directory.  
