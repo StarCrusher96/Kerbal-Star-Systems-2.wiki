@@ -6,6 +6,13 @@ Short transfer windows, compact orbits, and complex surface environments make Ae
 
 ## ☀️ Star: Aethera
 
+**Type:** M5V (red dwarf)  
+**Luminosity:** ~0.0017× Kerbol  
+**Temperature:** ~3050 K  
+**Mass:** ~0.115× Kerbol  
+**Radius:** ~0.105× Kerbol   
+**Notes:** Low radiation output, extremely compact planetary system  
+
 A dim M5-type red dwarf. Low radiation and tight orbital spacing allow for efficient transfers, though prolonged exposure in-system can be hazardous to unshielded missions due to stellar flares.
 
 ---
