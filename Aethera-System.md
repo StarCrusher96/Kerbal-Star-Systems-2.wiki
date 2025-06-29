@@ -50,6 +50,8 @@ A massive **ice-covered planet** with a frigid surface and unusual **red ice dep
 * **Byrr** – Small, irregular asteroid moon.
 * **Juno** – Another asteroid-like moon, heavily cratered and tumbling.
 
+![Kerbal Space Program Screenshot 2025 06 29 - 11 46 00 13](https://github.com/user-attachments/assets/431977bd-4717-4fdd-acbb-288d61881f52)
+
 ---
 
 ### 6. **Iores**
