@@ -17,7 +17,7 @@ Use the links below to navigate through the KSS2 documentation:
 ### 🌍 Star System Index *(coming soon)*
 
 - [Aethera System](https://github.com/StarCrusher96/Kerbal-Star-Systems-2/wiki/Aethera-System)
-- [Alpha Centauri System](#)
+- [Alpha Centauri System](https://github.com/StarCrusher96/Kerbal-Star-Systems-2/wiki/Nova-Kirbani-System-%7C-Alpha-Centauri)
 - [Luhman 16 System](#)
 - [Sirius System](#)
 - [Kerr Black Hole](#)
