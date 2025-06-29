@@ -8,7 +8,7 @@ This system features multiple stable planetary zones, diverse stellar conditions
 
 - **Type:** G2V (Sun-like)
 - **Luminosity:** 1.5× Kerbol
-- **Temperature:** ~5800 K
+- **Temperature:** ~5790 K
 
 The brighter of the binary pair, **Nova Kirbani A** hosts the majority of stable planetary orbits in the system. Its proximity to Nova Kirbani B creates occasional gravitational interactions that influence outer moons and minor bodies.
 
@@ -18,7 +18,7 @@ The brighter of the binary pair, **Nova Kirbani A** hosts the majority of stable
 
 - **Type:** K1V (orange dwarf)
 - **Luminosity:** 0.5× Kerbol
-- **Temperature:** ~5200 K
+- **Temperature:** ~5260 K
 
 Nova Kirbani B is a slightly smaller, dimmer companion to A, but still powerful enough to support planets of its own. Though the habitable zone is tighter, it allows for worlds with dynamic temperature gradients and dual-star illumination.
 
@@ -27,9 +27,8 @@ Nova Kirbani B is a slightly smaller, dimmer companion to A, but still powerful 
 ## 🔴 Star C: Proksimus Kirbani
 
 - **Type:** M5.5V (red dwarf)
-- **Luminosity:** ~0.0016× Kerbol
-- **Temperature:** ~3050 K
-- **Distance:** ~15,000 AU from the A–B pair
+- **Luminosity:** ~0.0017× Kerbol
+- **Temperature:** ~2992 K
 
 The dim, isolated third star of the Nova Kirbani system. **Proksimus Kirbani** is home to a set of tightly orbiting planets.
 
