@@ -72,6 +72,15 @@ Install **all** of the following mods:
 * 🌀 [VertexHeightOblateAdvanced](https://github.com/jamespglaze/VertexHeightOblateAdvanced/releases)
 * 🌀 [VertexColorMapEmissive](https://github.com/jamespglaze/VertexColorMapEmissive/releases/tag/v1.1.0)
 
+### 🔧 Sigma Mods (Now Manual)
+
+These were previously bundled with KSS2 but must now be installed manually:
+
+* 🔀 [Sigma Binary](https://github.com/Sigma88/Sigma-Binary) – Enables accuarate binaries  
+* 🌡️ [Sigma HeatShifter](https://github.com/Sigma88/Sigma-HeatShifter) – Modifies heat behavior in atmospheres  
+* 🖼️ [Sigma LoadingScreens](https://github.com/Sigma88/Sigma-LoadingScreens) – Customizes loading screens  
+* 🌌 [Sigma Replacements – SkyBox](https://github.com/Sigma88/Sigma-Replacements) – Custom skybox visuals  
+
 ---
 
 ## 🌅 Step 4: Visual Enhancements *(Optional but Recommended)*
