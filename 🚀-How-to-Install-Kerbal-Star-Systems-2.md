@@ -1,3 +1,10 @@
+![KSP Version](https://img.shields.io/badge/KSP-1.12.x-brightgreen)
+![RAM](https://img.shields.io/badge/RAM-16GB+-orange)
+![GPU](https://img.shields.io/badge/GPU-2GB%20VRAM-purple)
+![CKAN](https://img.shields.io/badge/CKAN-NOT%20SUPPORTED-red)
+![Install](https://img.shields.io/badge/Install-Manual%20Only-blue)
+![License](https://img.shields.io/badge/License-CC%20BY--NC--ND%204.0-blue)
+
 Follow these steps to get **Kerbal Star Systems 2** up and running in your KSP install.
 
 ---
