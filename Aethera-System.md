@@ -24,7 +24,7 @@ A tidally locked, heavily cratered world. Some of its largest impact basins cont
 
 ### 2. **Vespin**
 
-A dense **super-Venusian** world with an extremely thick atmosphere, global storms, and toxic conditions. Landing here is difficult — surviving is harder. It’s a natural testbed for atmospheric probes and long-duration high-pressure landers.
+A dense **super-Venusian** world with an extremely thick atmosphere, global storms, and toxic conditions. Landing here is difficult, surviving is harder. It’s a natural testbed for atmospheric probes and long-duration high-pressure landers.
 
 ---
 
