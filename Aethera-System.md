@@ -34,7 +34,10 @@ Possibly the **exposed core of a former gas giant**, this high-density, metal-ri
 
 ### 4. **Teshyr**
 
-A **tidally locked marginally habitable world** with salty liquid water trapped in permanent-shadow craters. Its dry, dusty surface is reminiscent of Mars, but localized microclimates may support life or terraforming.
+A **tidally locked, marginally habitable world** with a dry, dusty surface and stable temperatures near the terminator line. Several craters along this twilight zone contain salty liquid water, maintained by consistent solar grazing. Though the planet is mostly barren, these transition zones may support microbial life or future terraforming efforts.
+
+![Kerbal Space Program Screenshot 2025 06 29 - 11 47 46 75](https://github.com/user-attachments/assets/fc539cbd-e67c-4c1c-b58f-3419688b133c)
+
 
 ---
 
