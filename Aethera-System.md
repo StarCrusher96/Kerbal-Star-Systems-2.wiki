@@ -71,7 +71,7 @@ A ringed **super-Titan**, rich in **methane and ethane lakes**. The atmosphere i
 ## ☄️ Minor Bodies
 
 ### Aten
-A small, fast-moving comet that orbits deep within the inner system. Likely an old, fading body — still active but diminishing.
+A small, fast-moving comet that orbits deep within the inner system.
 
 ### Phoibe
 A larger, more active comet with a dynamic coma and trailing debris stream. Also located in the inner regions, offering early science returns for brave probes.
