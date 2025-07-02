@@ -76,7 +76,7 @@ Install **all** of the following mods:
 
 These were previously bundled with KSS2 but must now be installed manually:
 
-* 🔀 [Sigma Binary](https://github.com/Sigma88/Sigma-Binary) – Enables accuarate binaries  
+* 🔀 [Sigma Binary](https://github.com/Sigma88/Sigma-Binary) – Enables accurate binaries  
 * 🌡️ [Sigma HeatShifter](https://github.com/Sigma88/Sigma-HeatShifter) – Modifies heat behavior in atmospheres  
 * 🖼️ [Sigma LoadingScreens](https://github.com/Sigma88/Sigma-Replacements/releases/tag/B_v0.5.1) – Customizes loading screens  
 * 🌌 [Sigma Replacements – SkyBox](https://github.com/Sigma88/Sigma-Replacements) – Custom skybox visuals  
