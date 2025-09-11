@@ -94,7 +94,7 @@ These were previously bundled with KSS2 but must now be installed manually:
 * 🌅 [Scatterer](https://github.com/LGhassen/Scatterer/releases) – Atmospheric scattering and oceans  
 * 🪨 [Parallax Continued](https://github.com/Gameslinx/Parallax-Continued/releases/tag/1.0.1) – High-detail terrain and tessellation *(strongly recommended)*
 
-[![Parallax Continued: CKAN broken — manual install](https://img.shields.io/badge/Parallax%20Continued-CKAN%20broken%20—%20manual%20install-red?style=for-the-badge)](https://github.com/Gameslinx/Parallax-Continued/releases/tag/1.0.1)
+> ⚠️ **Parallax Continued via CKAN is broken.** Please **manual install** from the official release linked above.
 
 ### ✨ Optional Enhancements
 
