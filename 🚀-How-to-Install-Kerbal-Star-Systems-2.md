@@ -5,8 +5,6 @@
 ![Install](https://img.shields.io/badge/Install-Manual%20Only-blue)
 ![License](https://img.shields.io/badge/License-CC%20BY--NC--ND%204.0-blue)
 
-# 🚀 Installing Kerbal Star Systems 2
-
 Follow these steps to install **KSS2** into your Kerbal Space Program.
 
 ---
