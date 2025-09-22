@@ -81,7 +81,7 @@ A small, fast-moving comet that orbits deep within the inner system.
 ### Phoibe
 A larger, more active comet with a dynamic coma and trailing debris stream. Also located in the inner regions, offering early science returns for brave probes.
 
-### Mork–Thus
+### Mork–Thur
 A fascinating **binary asteroid pair**, locked in mutual orbit. Their unusual shapes and close gravitational dance make them a perfect target for flybys, landers, or binary gravity studies.
 
 ---
