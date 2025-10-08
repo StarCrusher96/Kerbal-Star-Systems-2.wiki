@@ -98,7 +98,6 @@ Install in this order to reduce conflicts.
 
 - [Singularity](https://github.com/LGhassen/Singularity) — black hole & wormhole rendering  
 - [Firefly](https://spacedock.info/mod/3813/Firefly) — re-entry effects  
-- [INSTANTIATOR](https://github.com/TheWhiteGuardian/Unofficial_INSTANTIATOR) — pulsar visuals  
 - [Distant Object Enhancement](https://github.com/net-lisias-ksp/DistantObject) — long-range visibility (overlaps Scatterer)  
 - [PlanetShine](https://forum.kerbalspaceprogram.com/topic/173138) — reflected glow from planets/moons  
 - [Deferred Rendering](https://github.com/LGhassen/Deferred/releases/tag/1.2.6.0) — optional lighting overhaul  
