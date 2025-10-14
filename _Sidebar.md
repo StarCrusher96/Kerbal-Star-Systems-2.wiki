@@ -1,7 +1,4 @@
 # 📖 KSS2 Wiki
-
-**Kerbal Star Systems 2**
-
 ---
 
 ## 🚀 Getting Started
