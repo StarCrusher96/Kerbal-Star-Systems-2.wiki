@@ -5,7 +5,7 @@
 
 ## 🧩 How We Build KSS2
 
-All content in **KSS2**—textures, models, heightmaps, and visual effects—is original, licensed, or purchased from legitimate sources.  
+All content in **KSS2**, including textures, models, heightmaps, and visual effects, is original, licensed, or purchased from legitimate sources.  
 No unlicensed or AI-generated assets are used in final releases.
 
 Although created as a **hobby project**, KSS2 follows professional-grade practices and tools to achieve a coherent and believable universe.
@@ -65,7 +65,7 @@ Our response was swift, transparent, and rooted in respect for both our own work
 Since then, KSS2 has implemented a formal verification process for every texture, model, and visual element before release, ensuring that each build is clean, compliant, and original.
 
 > These standards are now part of KSS2’s identity.  
-> We believe accountability and openness should be the norm—even in hobby-driven projects.
+> We believe accountability and openness should be the norm, even in hobby-driven projects.
 
 ---
 
@@ -87,7 +87,7 @@ For questions about asset origins or licensing, contact:
 - **GitHub Issues:** [Open a Discussion](https://github.com/StarCrusher96/Kerbal-Star-Systems-2/issues)  
 - **Discord:** [Join the Community](https://discord.com/invite/8mKywDaujE)
 
-Open communication resolves issues; hostility does not.  
+Open communication resolves issues, hostility does not.  
 We engage respectfully, even when others choose not to, because leading by example matters more than winning arguments.
 
 KSS2 is a passion project built in personal time. We do this out of curiosity and love for KSP, not for profit, yet we still hold ourselves to the same ethical and creative standards expected of professional work.
@@ -99,5 +99,5 @@ KSS2 is a passion project built in personal time. We do this out of curiosity an
 > *KSS2 exists to inspire curiosity and creativity through scientifically grounded imagination.*  
 > Every system, planet, and visual effect represents years of experimentation and learning.
 
-We are proud to have helped shape the benchmark for interstellar world-building in KSP—not by claiming perfection, but by improving constantly and taking responsibility when it counts.  
+We are proud to have helped shape the benchmark for interstellar world-building in KSP, not by claiming perfection, but by improving constantly and taking responsibility when it counts.  
 KSS2 remains a hobby project built with the care and integrity of professional work, proving that passion and accountability can coexist.
