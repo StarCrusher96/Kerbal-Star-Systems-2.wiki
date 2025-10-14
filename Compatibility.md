@@ -84,4 +84,4 @@ To achieve the best stability and visuals, use:
 ---
 
 > 🛰️ **Last updated:** October 2025  
-> For installation help, visit the [Installation Guide](https://github.com/StarCrusher96/Kerbal-Star-Systems-2/wiki/%F0%9F%9A%80-How-to-Install-Kerbal-Star-Systems-2)
+> For installation help, visit the [Installation Guide](https://github.com/StarCrusher96/Kerbal-Star-Systems-2/wiki/How-to-Install-Kerbal-Star-Systems-2)
