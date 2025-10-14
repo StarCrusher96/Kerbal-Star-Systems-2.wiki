@@ -11,7 +11,7 @@
 Everything you need to install and launch KSS2 successfully.
 
 - [How to Install KSS2](https://github.com/StarCrusher96/Kerbal-Star-Systems-2/wiki/How-to-Install-Kerbal-Star-Systems-2)
-- [Compatibility Guide](https://github.com/StarCrusher96/Kerbal-Star-Systems-2/wiki/Compatibility)
+- [Compatibility](https://github.com/StarCrusher96/Kerbal-Star-Systems-2/wiki/Compatibility)
 
 > ⚠️ CKAN is not supported. Manual installation ensures correct loading order and visuals.
 
