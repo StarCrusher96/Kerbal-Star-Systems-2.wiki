@@ -1,5 +1,3 @@
-# Compatibility
-
 > This page lists all **compatible and incompatible mods** for *Kerbal Star Systems 2 (KSS2)*.  
 > Always verify version numbers before updating dependencies or visual mods.
 
