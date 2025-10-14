@@ -10,7 +10,7 @@
 All content in **KSS2**, including textures, models, heightmaps, and visual effects, is original, licensed, or purchased from legitimate sources.  
 No unlicensed or AI-generated assets are used in final releases.
 
-We use professional tools and industry-standard workflows to create a cohesive and believable universe.
+We use professional tools and structured workflows to create a cohesive and believable universe, while keeping in mind that KSS2 remains a **community project built from personal passion**, not a commercial studio effort.
 
 **Tools and sources used:**
 
@@ -29,9 +29,11 @@ Each release goes through a full internal review before publication to confirm t
 KSS2 uses a limited number of professionally licensed or purchased assets to achieve high-quality results efficiently.  
 These are used under valid commercial or extended-use licenses and are customized to match KSS2’s unique art direction.
 
-> Examples include generic rock formations, texture bases, decals, and skyboxes that are heavily reworked and integrated into the broader design pipeline.
+> Examples include generic rock formations, plants, terrain texture bases, and decals that are often heavily reworked and integrated into the broader design pipeline.
 
 These resources allow KSS2 to maintain a level of polish and consistency that reflects our commitment to excellence, a standard we believe every mod should strive to meet.
+
+Even as a hobby project, we treat asset quality, attribution, and transparency with the same seriousness expected from professional work.
 
 ---
 
@@ -50,20 +52,23 @@ These resources allow KSS2 to maintain a level of polish and consistency that re
 
 ## 🔍 Asset Review and Corrections
 
-Early in our modding journey, some experimental assets contained small snippets from external materials used during testing.  
-As soon as this was discovered, we took immediate and transparent action:
+During development in 2025, a few experimental textures in KSS2 were found to contain small snippets from external materials that had been used temporarily during testing.  
+The inclusion was purely accidental and limited to early iterations. As soon as this was identified, we took immediate and transparent action:
 
-- Identified all affected files  
+- Identified all affected assets  
 - Removed or remade them from scratch  
-- Audited the entire asset library for compliance  
+- Re-reviewed the entire texture library for compliance  
 
-Mistakes can happen. What defines a creator is how they handle them.  
-Our response was decisive, transparent, and rooted in respect for both our work and the community that supports it.
+There were also a few isolated cases in much older projects that were handled in the same responsible way once discovered.  
+Each of these moments became an opportunity to strengthen our internal review process and raise the standard for how mod content should be managed.
 
-Since then, KSS2 has implemented a formal verification process for every texture, model, and visual effect before release, ensuring that what ships is clean, compliant, and original.
+Mistakes can happen, but how they are addressed defines professionalism.  
+Our response was swift, transparent, and rooted in respect for both our own work and the broader creative community.
+
+Since then, KSS2 has implemented a formal verification process for every texture, model, and visual element prior to release, ensuring that each build is clean, compliant, and original.
 
 > These standards are now part of KSS2’s identity.  
-> We believe professionalism and accountability should be the baseline, not the exception, in the modding scene.
+> We believe professionalism and accountability should be the baseline, not the exception, even for hobby-driven projects.
 
 ---
 
@@ -73,7 +78,7 @@ Procedural or AI-assisted tools such as Photoshop Generative Fill, Substance gra
 All final results are artist-directed, manually refined, and reviewed before integration.
 
 > KSS2 contains no AI-dumped or unlicensed assets.  
-> Every world, material, and texture is intentionally designed and shaped by hand.
+> If used. Every world, material, and texture is intentionally designed.
 
 ---
 
@@ -88,6 +93,8 @@ If you have legitimate questions or concerns about asset origins or licensing, p
 Open communication resolves issues; public hostility does not.  
 We continue to engage respectfully, even when others choose not to, because we believe in leading by example.
 
+KSS2 is a community passion project, not a company. We do this out of interest, curiosity, and love for the game. That makes honesty and collaboration even more important.
+
 ---
 
 ## 🌌 Our Philosophy
@@ -96,4 +103,5 @@ We continue to engage respectfully, even when others choose not to, because we b
 > Every system, planet, and effect represents years of learning, experimentation, and growth.
 
 We are proud to have helped shape the standard for interstellar world-building in KSP, not by claiming perfection but by constantly improving and taking responsibility when it matters.  
-That is what professionalism looks like, and it is the foundation on which KSS2 continues to evolve.
+KSS2 remains a hobby project built with the care and integrity of professional work.  
+That balance between passion and accountability is what keeps this project alive.
