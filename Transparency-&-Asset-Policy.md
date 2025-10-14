@@ -1,5 +1,3 @@
-# ⚖️ Transparency & Asset Policy
-
 > *Kerbal Star Systems 2 (KSS2)* is developed with transparency, responsibility, and respect for the creative work of others.  
 > This page outlines how assets are produced, verified, and licensed, and the standards we uphold to ensure integrity within the KSP modding community.
 
