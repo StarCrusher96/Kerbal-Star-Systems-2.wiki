@@ -1,19 +1,17 @@
-![KSP Version](https://img.shields.io/badge/KSP-1.12.x-brightgreen)
-![RAM](https://img.shields.io/badge/RAM-16GB+-orange)
-![GPU](https://img.shields.io/badge/GPU-2GB%20VRAM-purple)
-![CKAN](https://img.shields.io/badge/CKAN-NOT%20SUPPORTED-red)
-![Install](https://img.shields.io/badge/Install-Manual%20Only-blue)
-![License](https://img.shields.io/badge/License-CC%20BY--NC--ND%204.0-blue)
-
-Follow these steps to install **KSS2** into your Kerbal Space Program.
+Follow this guide to install Kerbal Star Systems 2 (KSS2) correctly for Kerbal Space Program 1.12.x.
+Manual installation is required - CKAN is not supported.
 
 ---
 
-## 🖥️ System Requirements
+## System Requirements
 
-* **KSP Version**: `1.12.x`  
-* **RAM**: 16 GB minimum  
-* **GPU**: 1–2 GB VRAM recommended  
+Component | Minimum | Recommended
+-- | -- | --
+KSP Version | 1.12.x | Latest 1.12.x release
+RAM | 16 GB | 32 GB for heavy mod setups
+GPU | 2 GB VRAM | 4 GB+ VRAM
+Disk Space | 5 GB | 10 GB with all packs installed
+Platform | Windows | macOS/Linux untested
 
 > 🛑 **Important:** KSS2 is not distributed via CKAN.  
 > Please do not redistribute or attempt to index this mod without permission.  
@@ -21,130 +19,90 @@ Follow these steps to install **KSS2** into your Kerbal Space Program.
 
 ---
 
-## 📁 Step 1: Download KSS2 Files
+## Step-by-Step Installation
+### 1. Download the latest release
 
-Before installing, remove any **older versions** of `KSS2` or `Galaxies Unbound` from your `GameData` folder.  
+* Visit [GitHub Releases](https://github.com/StarCrusher96/Kerbal-Star-Systems-2/releases)
+* Download the newest .zip files (Core + at least 1 system)
 
-Download the following `.zip` files from the [KSS2 GitHub Releases](https://github.com/StarCrusher96/Kerbal-Star-Systems-2/releases):
+### 2. Unzip KSS2
+* Extract KSS2 into your GameData folder
 
-- `KSS2_Core.zip`  
-- One or more system packs (e.g. `SystemAlphaCentauri`, `SystemLuhman16`, etc.)  
-- *(Optional)* `ContractPack.zip` for extra career contracts  
+Result:
+`Kerbal Space Program/GameData/KSS2`
 
----
+### 3. Install dependencies
+* Required mods (specific versions listed on their pages):
 
-## 🗂️ Step 2: Install KSS2
+| Dependency | Source | Purpose |
+|-------------|---------|---------|
+| Kopernicus | [GitHub](https://github.com/Kopernicus/Kopernicus/releases) | Required for planets and stars |
+| ModularFlightIntegrator | Bundled with Kopernicus | Required dependency |
+| ModuleManager | Bundled with Kopernicus | Required dependency |
+| KopernicusExpansion-ER | [Github](https://github.com/VabienArt/KopernicusExpansion-Continueder/releases) | Enables wormholes and special FX |
+| KSP Community Fixes | [Github](https://github.com/KSPModdingLibs/KSPCommunityFixes/releases) | Critical bugfix pack |
+| VertexMitchellNetravaliHeightMap | [Github](https://github.com/pkmniako/Kopernicus_VertexMitchellNetravaliHeightMap) | Advanced terrain detail |
+| VertexHeightOblateAdvanced | [Github](https://github.com/jamespglaze/VertexHeightOblateAdvanced/releases) | Oblate planet shapes |
+| VertexColorMapEmissive | [Github](https://github.com/jamespglaze/VertexColorMapEmissive/releases) | Adds emissive color mapping |
 
-📺 Need help? Watch this step-by-step video tutorial:
+* recommended enhancements (optional)
 
-[![Watch the video](https://img.youtube.com/vi/FBqJF5BtcIE/0.jpg)](https://www.youtube.com/watch?v=FBqJF5BtcIE)
+| Mod | Source | Purpose |
+|-----|---------|--------------|
+| Sigma Binary | [GitHub](https://github.com/Sigma88/Sigma-Binary) | Accurate binary star behavior |
+| Sigma HeatShifter | [GitHub](https://github.com/Sigma88/Sigma-HeatShifter) | Realistic atmospheric heating |
+| Sigma LoadingScreens | [GitHub](https://github.com/Sigma88/Sigma-Replacements/releases/tag/B_v0.5.1) | Custom loading screens |
+| Sigma Replacements – SkyBox | [GitHub](https://github.com/Sigma88/Sigma-Replacements) | Custom skybox for deep-space environments |
+| Volumetric EVE | [Patreon](https://www.patreon.com/c/blackrack/posts) | Volumetric clouds, auroras, geysers *(paid)* |
+| Scatterer | [GitHub](https://github.com/LGhassen/Scatterer/releases) | Atmospheres, ocean shaders, and light scattering |
+| Parallax Continued | [GitHub](https://github.com/Gameslinx/Parallax-Continued/releases/tag/1.0.1) | High-detail terrain and tessellation *(manual install required)* |
 
-🎥 **Video by [SPACEMAN_98](https://www.youtube.com/@SPACEMAN_98)**  
+* extra visual options
 
----
+| Mod | Source | Purpose |
+|-----|---------|--------------|
+| Singularity | [GitHub](https://github.com/LGhassen/Singularity) | Black hole and wormhole rendering |
+| Firefly | [SpaceDock](https://spacedock.info/mod/3813/Firefly) | Realistic re-entry and plasma effects |
+| Distant Object Enhancement | [GitHub](https://github.com/net-lisias-ksp/DistantObject) | Long-range object visibility *(may overlap with Scatterer)* |
+| PlanetShine | [Forum](https://forum.kerbalspaceprogram.com/topic/173138) | Reflected glow from planets and moons |
+| Deferred Rendering | [GitHub](https://github.com/LGhassen/Deferred/releases/tag/1.2.6.0) | Optional global lighting overhaul | 
 
-Each `.zip` contains a `GameData` folder. To install:
-
-1. Open each `.zip` and drag the **contents** of the `GameData` folder into your main `Kerbal Space Program/GameData` directory.  
-2. Allow the files to merge into **a single `KSS2` folder**.  
-
-✅ You should end up with **one folder**: `GameData/KSS2`  
-❌ Do **not** leave `KSS2_Core`, `SystemAlphaCentauri`, etc. as separate folders.  
-
-Your `KSS2` folder should look like this:  
-
-![KSS2Folder](https://github.com/user-attachments/assets/14c91616-038d-4200-998f-61d7afcf2de6)
-
-> 🧠 **Tip:** Install KSS2 first, then layer on visual/gameplay mods (EVE, Scatterer, parts, etc.).  
-This avoids conflicts and makes troubleshooting easier.  
-
----
-
-## 🔗 Step 3: Dependencies & Enhancements
-
-These mods enhance or enable KSS2, but not all are strictly required.  
-Install in this order to reduce conflicts.  
-
----
-
-### ✅ Required Mods (Install First)
-
-| Mod | Minimum Version / Notes |
-|---|---------------------------|
-| [Kopernicus](https://github.com/kopernicus/kopernicus/releases) | v217+ — required for planets/stars |
-| [KopernicusExpansion-ER](https://github.com/VabienArt/KopernicusExpansion-Continueder/releases) | Enables wormholes & special FX |
-| [KSP Community Fixes](https://github.com/KSPModdingLibs/KSPCommunityFixes/releases) | Critical bugfix pack |
-| [VertexMitchellNetravaliHeightMap](https://github.com/pkmniako/Kopernicus_VertexMitchellNetravaliHeightMap) | Advanced terrain detail |
-| [VertexHeightOblateAdvanced](https://github.com/jamespglaze/VertexHeightOblateAdvanced/releases) | Oblate planet shapes |
-| [VertexColorMapEmissive (v1.1.0)](https://github.com/jamespglaze/VertexColorMapEmissive/releases/tag/v1.1.0) | Adds emissive color mapping |
+### 4. Launch KSP
+* Start the game normally.
+* The first load may take several minutes.
 
 ---
 
-### 🛠 Recommended Enhancements (Optional)
+## ⚠️ Important Notes
 
-| Mod | What It Adds |
-|---|---------------|
-| [Sigma Binary](https://github.com/Sigma88/Sigma-Binary) | Accurate binary star behavior |
-| [Sigma HeatShifter](https://github.com/Sigma88/Sigma-HeatShifter) | Realistic atmospheric heating |
-| [Sigma LoadingScreens](https://github.com/Sigma88/Sigma-Replacements/releases/tag/B_v0.5.1) | Custom loading screens |
-| [Sigma Replacements – SkyBox](https://github.com/Sigma88/Sigma-Replacements) | Custom space skybox |
-| [Volumetric EVE](https://www.patreon.com/c/blackrack/posts) | Clouds, auroras, geysers *(paid)* |
-| [Scatterer](https://github.com/LGhassen/Scatterer/releases) | Atmospheres & oceans |
-| [Parallax Continued](https://github.com/Gameslinx/Parallax-Continued/releases/tag/1.0.1) | High-detail terrain *(manual install required)* |
+* CKAN is not supported - install manually to prevent path errors.
+* Do not rename folders (configs reference exact paths).
+* The first load may take 2-5 minutes due to Kopernicus caching.
+* Avoid legacy visual packs (e.g. Stock EVE, Astronomer’s Visual Pack).
 
 ---
 
-### ✨ Extra Visual Options
+## ✅ Verify Installation
 
-- [Singularity](https://github.com/LGhassen/Singularity) — black hole & wormhole rendering  
-- [Firefly](https://spacedock.info/mod/3813/Firefly) — re-entry effects  
-- [Distant Object Enhancement](https://github.com/net-lisias-ksp/DistantObject) — long-range visibility (overlaps Scatterer)  
-- [PlanetShine](https://forum.kerbalspaceprogram.com/topic/173138) — reflected glow from planets/moons  
-- [Deferred Rendering](https://github.com/LGhassen/Deferred/releases/tag/1.2.6.0) — optional lighting overhaul  
-
----
-
-### ⚠️ Installation Order & Conflicts
-
-- Always install **Required Mods first**  
-- Then install **Recommended Enhancements**  
-- Add **Extra Visual Mods** last, if desired  
-- Avoid **Legacy EVE** or **EVE Redux** (incompatible)  
-- Be cautious with overlapping mods (e.g., Scatterer vs Distant Object)  
+1. The KSS2 splash art appears on startup.
+2. In the Tracking Station, additional star systems are visible.
+3. If you only see Kerbol:
+* Check that Kopernicus and ModularFlightIntegrator are installed.
+* Confirm you don’t have a nested GameData/GameData/ folder.
+* Confirm you got only 1 KSS2 folder in GameData
+* Confirm you installed Core + at least 1 system
 
 ---
 
-## ⚙️ Step 4: Configure Your Experience
+## 🧪 Troubleshooting
+Issue | Cause | Fix
+-- | -- | --
+Black planets | Texture Quality set to Half | Set to Full in KSP graphics settings
+Missing atmospheres | Scatterer missing | Reinstall Scatterer
+Green flashes at Luhman 16 | TUFX HDR enabled | Disable HDR in TUFX profile
+Crash on load | Out of RAM | Remove heavy visual mods or increase paging file
+Long loading times | Normal behavior | Wait 2-5 minutes for Kopernicus cache
 
-Edit `KSS2Settings.cfg` in the `KSS2` folder to adjust gameplay, visuals, and expansions.
+> 💬 Need help? Join our [Discord](https://discord.com/invite/8mKywDaujE)
+ for installation support.
 
-Key options include:  
-
-- **HomeSwitch** → start on Kerbin or Alva  
-- **DistanceFactor** → scale interstellar distances (0.5–100)  
-- **Rescale** → resize planetary bodies (requires Sigma Dimensions)  
-- **Expansions** → enable Pandor, Blalo, Proxima b, etc.  
-- **Visual Options** → toggle skybox, flares, custom icons  
-- **Space Features** → wormholes, anomalies, exotic challenges  
-- **CommNet Support** → interstellar relays  
-- **Asteroids** → enable Kerbol & extrasolar asteroid belts  
-
----
-
-## 🧪 Known Issues
-
-- ❌ Legacy EVE not supported  
-- ⚠️ Green flashes at Luhman 16 A & B → disable HDR in TUFX  
-- ⚠️ Maneuver Tool bug (stock issue) → use [KSP Community Fixes](https://github.com/KSPModdingLibs/KSPCommunityFixes)  
-- 🌑 Dark planet bug → set *Texture Quality* to **Full** in KSP settings  
-
-![screenshot](https://raw.githubusercontent.com/KSPModdingLibs/KSPCommunityFixes/master/Screenshots/settings.gif)
-
----
-
-## 💬 Need Help?
-
-- Join the [KSS2 Discord](https://discord.com/invite/8mKywDaujE) for support, bug reports, and dev previews  
-- Watch [YouTube devlogs](https://www.youtube.com/@starcrusher96) for updates  
-
----
