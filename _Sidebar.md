@@ -1,6 +1,4 @@
 # 📖 KSS2 Wiki
----
-
 ## 🚀 Getting Started
 - [Home](Home)
 - [How to Install KSS2](How-to-Install-Kerbal-Star-Systems-2)
