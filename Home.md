@@ -38,7 +38,7 @@ Each system is designed with scientific plausibility, distinct gameplay identity
 Learn about the creative and technical processes behind KSS2, from artistic direction to asset creation and transparency.
 
 - [⚖️ Transparency & Asset Policy](https://github.com/StarCrusher96/Kerbal-Star-Systems-2/wiki/Transparency-&-Asset-Policy)
-- [🧠 Mod Philosophy & Design Goals](#)
+- [🧠 Mod Philosophy & Design Goals](https://github.com/StarCrusher96/Kerbal-Star-Systems-2/wiki/Compatibility)
 - [🛠️ Tools, Pipelines, and Credits](#)
 - [📅 Roadmap & In-Development Systems](#)
 
