@@ -56,7 +56,7 @@ The inclusion was purely accidental and limited to early iterations. Once identi
 - Removed or remade them from scratch  
 - Re-reviewed the entire texture library for compliance  
 
-A few isolated cases in older projects were handled in the same responsible way when discovered. Others may claim we hid or covered things up, but that has never been the case. Each incident became an opportunity to strengthen our internal review process and raise expectations for how mod content should be managed.
+A few isolated cases in older projects were handled in the same responsible way when discovered. Others may claim we hid or covered things up, but that has never been the case. Each incident became an opportunity to strengthen our internal review process and raise expectations for how mod content should be managed. We also encourage other mod teams to uphold similar standards of transparency and responsibility within the community.
 
 Mistakes happen, but how they are handled defines professionalism.  
 Our response was swift, transparent, and rooted in respect for both our own work and the wider creative community.
