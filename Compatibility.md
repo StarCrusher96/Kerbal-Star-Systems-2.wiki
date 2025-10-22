@@ -44,7 +44,6 @@
 | [Outer Planets Mod](https://github.com/Poodmund/Outer-Planets-Mod) | ✅ | Compatible |
 | [Promised Worlds](https://github.com/PromisedWorlds/PromisedWorlds) | ✅ | Compatible |
 | [Sol/RSS](https://github.com/KSP-RO/RealSolarSystem) | ✅ | Compatible (advanced setup required) |
-| Better Kerbol | ❌ | Incompatible: KSS2 already includes its own custom Kerbol configuration and visuals. |
 
 ---
 
@@ -58,6 +57,7 @@
 | **Full KSRSS Install** | Replaces the stock Kerbol system |
 | **Parallax v1 / v2 (Legacy)** | Obsolete shaders, not supported |
 | **Komplexity** | Broken or outdated dependency references |
+| **Better Kerbol** | KSS2 already includes its own custom Kerbol configuration and visuals. |
 
 ---
 
