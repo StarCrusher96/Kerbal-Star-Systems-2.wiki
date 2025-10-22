@@ -61,6 +61,9 @@ A few isolated cases in older projects were handled in the same responsible way 
 Mistakes happen, but how they are handled defines professionalism.  
 Our response was swift, transparent, and rooted in respect for both our own work and the wider creative community.
 
+We’ve learned that accountability speaks louder than online noise.
+Real progress in the modding scene comes from integrity and collaboration, not hostility.
+
 Since then, KSS2 has implemented a formal verification process for every texture, model, and visual element before release, ensuring that each build is clean, compliant, and original.
 
 > These standards are now part of KSS2’s identity.  
