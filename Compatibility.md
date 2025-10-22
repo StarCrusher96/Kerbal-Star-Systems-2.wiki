@@ -44,6 +44,7 @@
 | [Outer Planets Mod](https://github.com/Poodmund/Outer-Planets-Mod) | ✅ | Compatible |
 | [Promised Worlds](https://github.com/PromisedWorlds/PromisedWorlds) | ✅ | Compatible |
 | [Sol/RSS](https://github.com/KSP-RO/RealSolarSystem) | ✅ | Compatible (advanced setup required) |
+| Better Kerbol | ❌ | Incompatible: KSS2 already includes its own custom Kerbol configuration and visuals. |
 
 ---
 
