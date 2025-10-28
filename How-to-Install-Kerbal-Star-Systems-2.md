@@ -25,7 +25,7 @@ Platform | Windows | macOS/Linux untested
 * Visit [GitHub Releases](https://github.com/StarCrusher96/Kerbal-Star-Systems-2/releases)
 * Download the newest .zip files (Core + at least 1 system)
 
-### Installation Video Guide  
+### ➡ Installation Video Guide  
 [![KSS2 Installation Tutorial](https://img.youtube.com/vi/FBqJF5BtcIE/0.jpg)](https://www.youtube.com/watch?v=FBqJF5BtcIE)
 
 ### 2. Unzip KSS2
