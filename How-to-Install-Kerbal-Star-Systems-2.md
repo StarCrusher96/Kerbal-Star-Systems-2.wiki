@@ -52,7 +52,7 @@ Result:
 
 | Mod | Source | Purpose |
 |-----|---------|--------------|
-| Sigma Binary | [GitHub](https://github.com/Sigma88/Sigma-Binary) | Accurate binary star behavior |
+| Sigma Binary | [GitHub](https://github.com/Sigma88/Sigma-Binary) | Accurate binary celestial behavior |
 | Sigma HeatShifter | [GitHub](https://github.com/Sigma88/Sigma-HeatShifter) | Realistic atmospheric heating |
 | Sigma LoadingScreens | [GitHub](https://github.com/Sigma88/Sigma-Replacements/releases/tag/B_v0.5.1) | Custom loading screens |
 | Sigma Replacements – SkyBox | [GitHub](https://github.com/Sigma88/Sigma-Replacements) | Custom skybox for deep-space environments |
