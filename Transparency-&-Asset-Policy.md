@@ -6,7 +6,7 @@
 ## 🧩 How We Build KSS2
 
 All content in **KSS2**, including textures, models, heightmaps, and visual effects, is original, licensed, or purchased from legitimate sources.  
-No unlicensed or AI-generated assets are used in final releases.
+No unlicensed or unreviewed AI-generated assets are used in final releases.
 
 Although created as a **hobby project**, KSS2 follows professional-grade practices and tools to achieve a coherent and believable universe.
 
@@ -56,12 +56,12 @@ The inclusion was purely accidental and limited to early iterations. Once identi
 - Removed or remade them from scratch  
 - Re-reviewed the entire texture library for compliance  
 
-A few isolated cases in older projects were handled in the same responsible way when discovered. Others may claim we hid or covered things up, but that has never been the case. Each incident became an opportunity to strengthen our internal review process and raise expectations for how mod content should be managed. We also encourage other mod teams to uphold similar standards of transparency and responsibility within the community.
+A few isolated cases in older projects were handled in the same responsible way when discovered. Some claims have suggested otherwise, but transparency has always been our approach. Each incident became an opportunity to strengthen our internal review process and raise expectations for how mod content should be managed. We also encourage other mod teams to uphold similar standards of transparency and responsibility within the community.
 
 Mistakes happen, but how they are handled defines professionalism.  
 Our response was swift, transparent, and rooted in respect for both our own work and the wider creative community.
 
-We’ve learned that accountability speaks louder than online noise.
+We’ve learned that accountability speaks louder than online noise.  
 Real progress in the modding scene comes from integrity and collaboration, not hostility.
 
 Since then, KSS2 has implemented a formal verification process for every texture, model, and visual element before release, ensuring that each build is clean, compliant, and original.
@@ -76,11 +76,24 @@ Since then, KSS2 has implemented a formal verification process for every texture
 Procedural or AI-assisted tools such as Photoshop Generative Fill, Substance graphs, or Grand Designer are used only to speed up creative workflows, never to mass-produce content.  
 All final results are artist-directed, manually refined, and reviewed before integration.
 
-Some visual elements, such as loading screens are initially generated with the assistance of AI tools and subsequently edited, refined, and finalized in Photoshop to meet KSS2’s artistic and technical standards.  
+Some visual elements, such as loading screens, are initially generated with the assistance of AI tools and subsequently edited, refined, and finalized in Photoshop to meet KSS2’s artistic and technical standards.  
 These tools are used under paid, licensed plans, and their output is treated strictly as a starting point rather than a finished asset.
 
 > KSS2 contains no AI-dumped or unlicensed assets.  
 > Every world, material, and texture is intentionally designed and finished by hand.
+
+---
+
+## 🤖 On the Broader Context of AI Usage
+
+AI-assisted systems are now deeply integrated into modern creative and technical workflows, including communication platforms, social media, image processing, and development tools.  
+In this environment, the responsible use of **paid, licensed generative AI tools** should not be treated as inherently unethical or illegitimate.
+
+What matters is *how* such tools are used: transparently, within license terms, and as part of a human-directed creative process rather than as a shortcut to mass production or asset dumping.
+
+KSS2’s approach reflects this distinction. AI-assisted tools are used as workflow accelerators, not replacements for authorship, craftsmanship, or artistic intent.
+
+> Ethical concerns arise from misuse, lack of attribution, or unlicensed distribution not from the presence of AI itself.
 
 ---
 
