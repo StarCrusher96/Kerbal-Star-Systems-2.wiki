@@ -52,6 +52,7 @@ Result:
 
 | Mod | Source | Purpose |
 |-----|---------|--------------|
+| Scaled Decorator | [GitHub](https://github.com/Sushutt/ScaledDecorator/releases) | Unity Effects |
 | Sigma Binary | [GitHub](https://github.com/Sigma88/Sigma-Binary) | Accurate binary celestial behavior |
 | Sigma HeatShifter | [GitHub](https://github.com/Sigma88/Sigma-HeatShifter) | Realistic atmospheric heating |
 | Sigma LoadingScreens | [https://github.com/Sigma88/Sigma-LoadingScreens/releases/tag/v0.5.0) | Custom loading screens |
