@@ -55,7 +55,7 @@ Result:
 | Scaled Decorator | [GitHub](https://github.com/Sushutt/ScaledDecorator/releases) | Unity Effects |
 | Sigma Binary | [GitHub](https://github.com/Sigma88/Sigma-Binary) | Accurate binary celestial behavior |
 | Sigma HeatShifter | [GitHub](https://github.com/Sigma88/Sigma-HeatShifter) | Realistic atmospheric heating |
-| Sigma LoadingScreens | [https://github.com/Sigma88/Sigma-LoadingScreens/releases/tag/v0.5.0) | Custom loading screens |
+| Sigma LoadingScreens | [GitHub](https://github.com/Sigma88/Sigma-LoadingScreens/releases/tag/v0.5.0) | Custom loading screens |
 | Sigma Replacements – SkyBox | [GitHub](https://github.com/Sigma88/Sigma-Replacements) | Custom skybox for deep-space environments |
 | Volumetric EVE | [Patreon](https://www.patreon.com/c/blackrack/posts) | Volumetric clouds, auroras, geysers *(paid)* |
 | Scatterer | [GitHub](https://github.com/LGhassen/Scatterer/releases) | Atmospheres, ocean shaders, and light scattering |
