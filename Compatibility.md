@@ -26,6 +26,7 @@
 | [Scatterer](https://github.com/LGhassen/Scatterer/releases) | ✅ | Adds atmospheres and ocean shaders |
 | [Parallax Continued](https://github.com/Gameslinx/Parallax-Continued/releases/tag/1.0.1) | ✅ | Enables terrain tessellation and detailed surfaces |
 | [Singularity](https://github.com/LGhassen/Singularity) | ✅ | Simulates black holes and wormholes shaders |
+| [Scaled Decorator](https://github.com/Sushutt/ScaledDecorator/releases) | ✅ | Unity Effects |
 | [Firefly](https://spacedock.info/mod/3813/Firefly) | ✅ | Adds realistic re-entry effects |
 | [PlanetShine](https://forum.kerbalspaceprogram.com/topic/173138) | ✅ | Adds ambient light and planet glow |
 | [Deferred Rendering](https://github.com/LGhassen/Deferred/releases/tag/1.2.6.0) | ✅ | Optional advanced lighting renderer |
