@@ -12,11 +12,11 @@ Although created as a **hobby project**, KSS2 follows professional-grade practic
 
 **Tools and sources**
 
-- **Adobe Photoshop** – texture creation and refinement  
-- **Substance Designer** – procedural materials  
-- **Grand Designer**, **Gaea**, **World Machine** – terrain generation  
-- **Unity + Kopernicus** – integration and testing  
-- **Licensed assets** – selected 3D models and textures legally purchased from verified marketplaces such as CGTrader, Sketchfab, and TextureHaven  
+- **Adobe Photoshop** - texture creation and refinement  
+- **Substance Designer** - procedural materials  
+- **Grand Designer**, **Gaea**, **World Machine** - terrain generation  
+- **Unity + Kopernicus** - integration and testing  
+- **Licensed assets** - selected 3D models and textures legally purchased from verified marketplaces such as CGTrader, Sketchfab, and TextureHaven  
 
 Every release is reviewed internally to confirm that all content is legitimate, original, and visually consistent.
 
