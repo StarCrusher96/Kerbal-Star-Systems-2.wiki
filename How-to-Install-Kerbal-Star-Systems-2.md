@@ -103,7 +103,6 @@ Issue | Cause | Fix
 -- | -- | --
 Black planets | Texture Quality set to Half | Set to Full in KSP graphics settings
 Missing atmospheres | Scatterer missing | Reinstall Scatterer
-Green flashes at Luhman 16 | TUFX HDR enabled | Disable HDR in TUFX profile
 Crash on load | Out of RAM | Remove heavy visual mods or increase paging file
 Long loading times | Normal behavior | Wait 2-5 minutes for Kopernicus cache
 
