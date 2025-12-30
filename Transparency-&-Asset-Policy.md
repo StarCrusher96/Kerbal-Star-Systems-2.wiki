@@ -76,6 +76,9 @@ Since then, KSS2 has implemented a formal verification process for every texture
 Procedural or AI-assisted tools such as Photoshop Generative Fill, Substance graphs, or Grand Designer are used only to speed up creative workflows, never to mass-produce content.  
 All final results are artist-directed, manually refined, and reviewed before integration.
 
+Some visual elements, such as loading screens are initially generated with the assistance of AI tools and subsequently edited, refined, and finalized in Photoshop to meet KSS2’s artistic and technical standards.  
+These tools are used under paid, licensed plans, and their output is treated strictly as a starting point rather than a finished asset.
+
 > KSS2 contains no AI-dumped or unlicensed assets.  
 > Every world, material, and texture is intentionally designed and finished by hand.
 
