@@ -34,6 +34,9 @@ Platform | Windows | macOS/Linux untested
 Result:
 `Kerbal Space Program/GameData/KSS2`
 
+<img width="153" height="306" alt="folder" src="https://github.com/user-attachments/assets/d14fe36c-07c2-4d3f-9dea-e5d9ff6eccea" />
+
+
 ### 3. Install dependencies
 * Required mods (specific versions listed on their pages):
 
