@@ -23,11 +23,11 @@ Explore the handcrafted systems and planets that define the KSS2 universe.
 Each system is designed with scientific plausibility, distinct gameplay identity, and visual depth.
 
 - [Aethera System](https://github.com/StarCrusher96/Kerbal-Star-Systems-2/wiki/Aethera-System)
-- [Nova Kirbani System (Alpha Centauri)](https://github.com/StarCrusher96/Kerbal-Star-Systems-2/wiki/Nova-Kirbani-System-%7C-Alpha-Centauri)
-- [Korman 16 (Luhman 16)](#)
-- [Seirios System (Sirius)](#)
+- [Nova Kirbani System](https://github.com/StarCrusher96/Kerbal-Star-Systems-2/wiki/Nova-Kirbani-System-%7C-Alpha-Centauri)
+- [Kormin System](#)
+- [Seereon System](#)
+- [Orbel System](#)
 - [Kerr System (Black Hole)](#)
-- [Kerbol System Enhancements](#)
 
 > *Coming soon:* individual pages for planets, moons, and unique environmental mechanics.
 
