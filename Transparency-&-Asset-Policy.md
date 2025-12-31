@@ -97,7 +97,7 @@ KSS2’s approach reflects this distinction. AI-assisted tools are used as workf
 
 ---
 
-## 🛈 Transparency & CKAN
+## 🛈 Absence on CKAN
 
 I want to be transparent about why KSS2 is not distributed via CKAN.
 
