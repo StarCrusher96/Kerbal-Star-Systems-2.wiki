@@ -101,18 +101,18 @@ KSS2’s approach reflects this distinction. AI-assisted tools are used as workf
 
 I want to be transparent about why KSS2 is not distributed via CKAN.
 
-In the past, I have had difficult experiences with CKAN moderation and dispute handling.
-While similar issues involving other mods were often resolved quietly, problems involving KSS2 escalated quickly and publicly, ultimately leading to my removal from the platform.
-These interactions were handled in a way I experienced as inconsistent and disproportionate, which broke my trust in CKAN as a fair distribution channel for this project.
+In the past, I have had challenging experiences with CKAN moderation and dispute handling.  
+While similar issues involving other mods were often addressed quietly or internally, situations involving KSS2 escalated quickly and publicly, ultimately resulting in my removal from the platform.  
+These interactions felt inconsistent and disproportionate, which significantly reduced my confidence in CKAN as a reliable and fair distribution channel for this project.
 
-That said, I do believe CKAN can be useful for smaller mods or simple part packs.
-However, large-scale planet mods like KSS2 are significantly more complex and do not always fit well within CKAN’s constraints and dependency model.
+That said, CKAN can be a useful tool for smaller mods or simple part packs.  
+However, large-scale planet mods like KSS2 are inherently complex, with tightly coupled dependencies, version sensitivity, and installation order requirements that do not always align well with CKAN’s model or constraints.
 
-We have consistently observed that a large portion of reported issues are not caused by KSS2 itself, but by CKAN-related installation errors, version mismatches, or dependency problems.
-Investigating and triaging these reports takes a substantial amount of time and resources away from actual development.
+Over time, we have consistently observed that a substantial portion of reported issues were **not caused by KSS2 itself**, but instead stemmed from **CKAN-related installation behavior**, such as dependency resolution, version mismatches, or partial installs.  
+Investigating these reports requires considerable time and effort, often without leading to improvements to the mod itself.
 
-In the past, users were generally more familiar with manual mod installation and basic troubleshooting.
-While CKAN has undeniably made mod management easier, it has also reduced that level of understanding, which becomes problematic for complex, tightly integrated mods like KSS2.
+Historically, users were generally more familiar with manual mod installation and basic troubleshooting.  
+While CKAN has made mod management more accessible, it has also reduced that baseline understanding, which becomes a limiting factor when dealing with complex, system-spanning mods like KSS2.
 
 For these reasons, KSS2 is distributed manually only, and support is provided exclusively for manual installations.
 
