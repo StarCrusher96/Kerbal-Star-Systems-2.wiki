@@ -108,7 +108,7 @@ These interactions felt inconsistent and disproportionate, which significantly r
 That said, CKAN can be a useful tool for smaller mods or simple part packs.  
 However, large-scale planet mods like KSS2 are inherently complex, with tightly coupled dependencies, version sensitivity, and installation order requirements that do not always align well with CKAN’s model or constraints.
 
-Over time, we have consistently observed that a substantial portion of reported issues were **not caused by KSS2 itself**, but instead stemmed from **CKAN-related installation behavior**, such as dependency resolution, version mismatches, or partial installs.  
+Over time, we have consistently observed that a substantial portion of reported issues were not caused by KSS2 itself, but instead stemmed from CKAN-related installation behavior, such as dependency resolution, version mismatches, or partial installs.  
 Investigating these reports requires considerable time and effort, often without leading to improvements to the mod itself.
 
 Historically, users were generally more familiar with manual mod installation and basic troubleshooting.  
