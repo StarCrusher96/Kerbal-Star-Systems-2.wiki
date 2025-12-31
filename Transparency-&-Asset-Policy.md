@@ -97,6 +97,27 @@ KSS2’s approach reflects this distinction. AI-assisted tools are used as workf
 
 ---
 
+## 🛈 Transparency & CKAN
+
+I want to be transparent about why KSS2 is not distributed via CKAN.
+
+In the past, I have had difficult experiences with CKAN moderation and dispute handling.
+While similar issues involving other mods were often resolved quietly, problems involving KSS2 escalated quickly and publicly, ultimately leading to my removal from the platform.
+These interactions were handled in a way I experienced as inconsistent and disproportionate, which broke my trust in CKAN as a fair distribution channel for this project.
+
+That said, I do believe CKAN can be useful for smaller mods or simple part packs.
+However, large-scale planet mods like KSS2 are significantly more complex and do not always fit well within CKAN’s constraints and dependency model.
+
+We have consistently observed that a large portion of reported issues are not caused by KSS2 itself, but by CKAN-related installation errors, version mismatches, or dependency problems.
+Investigating and triaging these reports takes a substantial amount of time and resources away from actual development.
+
+In the past, users were generally more familiar with manual mod installation and basic troubleshooting.
+While CKAN has undeniably made mod management easier, it has also reduced that level of understanding, which becomes problematic for complex, tightly integrated mods like KSS2.
+
+For these reasons, KSS2 is distributed manually only, and support is provided exclusively for manual installations.
+
+---
+
 ## 💬 Communication and Conduct
 
 We welcome constructive dialogue and collaboration.  
