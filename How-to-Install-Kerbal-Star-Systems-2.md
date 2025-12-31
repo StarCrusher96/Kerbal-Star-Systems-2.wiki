@@ -1,5 +1,5 @@
 Follow this guide to install Kerbal Star Systems 2 (KSS2) correctly for Kerbal Space Program 1.12.x.
-Manual installation is required - CKAN is not supported.
+Manual installation is required - [CKAN is not supported](https://github.com/StarCrusher96/Kerbal-Star-Systems-2/wiki/Transparency-&-Asset-Policy#-absence-on-ckan).
 
 ---
 
