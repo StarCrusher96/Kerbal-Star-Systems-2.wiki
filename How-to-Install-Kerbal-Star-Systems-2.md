@@ -8,7 +8,7 @@ Manual installation is required - CKAN is not supported.
 Component | Minimum | Recommended
 -- | -- | --
 KSP Version | 1.12.x | Latest 1.12.x release
-RAM | 16 GB | 32 GB for heavy mod setups
+RAM | 16 GB | 16-32 GB for heavy mod setups
 GPU | 2 GB VRAM | 4 GB+ VRAM
 Disk Space | 5 GB | 10 GB with all packs installed
 Platform | Windows | macOS/Linux untested
