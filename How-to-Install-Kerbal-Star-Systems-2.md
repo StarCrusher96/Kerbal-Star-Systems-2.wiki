@@ -26,7 +26,7 @@ Platform | Windows | macOS/Linux untested
 * Download the newest .zip files (Core_Configs, Core_Textures + at least 1 system)
 
 ### ➡ Installation Video Guide (slightly dated)
-[![KSS2 Installation Tutorial](https://img.youtube.com/vi/FBqJF5BtcIE/0.jpg)](https://www.youtube.com/watch?v=FBqJF5BtcIE)
+[![KSS2 Installation Tutorial](https://img.youtube.com/vi/FBqJF5BtcIE/0.jpg)](https://www.youtube.com/watch?v=bGw612trMy4)
 
 ### 2. Unzip KSS2
 * Extract the download and place the `KSS2` folder(s) directly into your `GameData` directory.
