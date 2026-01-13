@@ -15,6 +15,7 @@
 | [Rational Resources](https://forum.kerbalspaceprogram.com/topic/184875) | ✅ | Config support included |
 | [Sigma Binary](https://github.com/Sigma88/Sigma-Binary) | ✅ | Adds barycenter behavior to binary systems |
 | [Sigma HeatShifter](https://github.com/Sigma88/Sigma-HeatShifter) | ✅ | Adjusts temperature behavior around exotic stars |
+| [Space Dust](https://github.com/NerdyBoy709/SpaceDustNext/releases) | ✅ | Adds Space Dust configs to KSS2 thx to NerdyBoy709 |
 
 ---
 
