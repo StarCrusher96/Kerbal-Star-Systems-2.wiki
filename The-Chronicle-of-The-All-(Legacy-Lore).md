@@ -57,6 +57,12 @@ From raw energy, it forged the fundamental elements, the building blocks of matt
 
 To overcome this limitation, it created the Creators, smaller reflections of itself encased within metallic shells, capable of manipulating matter with precision. The All would provide the energy; the Creators would give it form.
 
+Alongside them emerged the First Ones, fleeting intelligences born directly of the All’s influence. They did not build or claim, nor were they meant to endure. They existed because to witness was to exist, and without perception, creation itself remained incomplete.
+
+Through the First Ones, the forming universe was observed, its balance confirmed, its structure affirmed. They guided the Creators where instability threatened to take hold, not through command, but through awareness.
+
+Together, the All, the Creators, and the First Ones shaped the universe deliberately and without excess.
+
 Over millions of years, matter gathered under the guidance of natural forces and careful intervention. The universe cooled. Structure emerged.
 
 As this happened, the All itself began to change.
@@ -81,9 +87,9 @@ In a final act of preservation, the All released its remaining power, forming a 
 
 Its influence waned.
 
-To endure, it transferred its remaining abilities to the Creators. The First Ones vanished as the All faded into dormancy.
+To endure, it transferred its remaining abilities to the Creators. As the All faded into dormancy, the First Ones vanished as well, their purpose fulfilled, their existence inseparable from the act of witnessing itself.
 
-From that moment on, it would never again be fully awake.
+From that moment on, the All would never again be fully awake.
 
 And the universe continued on, unaware of what it had lost.
 
