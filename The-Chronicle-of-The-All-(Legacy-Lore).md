@@ -125,6 +125,8 @@ A select few of these creatures were taught fragments of the universe’s true h
 
 And slowly, a new civilization began to awaken.
 
+<img src="https://github.com/user-attachments/assets/d160a6c7-b982-41e7-88a4-5ed3ec11b40c" align="center" width="1024"/>
+
 ## Part V - The Period of Tranquility
 
 Intelligent life vanished from the regions surrounding The All.
