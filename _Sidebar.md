@@ -8,13 +8,14 @@
 
 ## 🌌 Systems & Exploration
 - [Aethera System](Aethera-System)
-- [Nova Kirbani System | Alpha Centauri](Nova-Kirbani-System-%7C-Alpha-Centauri)
+- [Nova Kirbani System](Nova-Kirbani-System-%7C-Alpha-Centauri)
 
 ---
 
 ## 🧠 Development & Policy
 - [Transparency & Asset Policy](Transparency-&-Asset-Policy)
 - [StarCrusher’s Archive](StarCrusher’s-Archive)
+- [The Chronicle of The All (Legacy Lore)]
 
 ---
 
