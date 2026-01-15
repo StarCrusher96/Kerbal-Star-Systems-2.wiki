@@ -49,8 +49,6 @@ And as the old universe collapsed into silence, time and space ignited anew.
 
 ## Part II - The Age of Creation
 
-<img src="https://github.com/user-attachments/assets/71073458-1825-475b-acdc-358f615ac33a" align="left" width="500"/>
-
 At the dawn of the new universe, there existed only one thing that possessed both age and mass.
 
 A radiant orb of blinding white light.
@@ -96,6 +94,8 @@ To endure, it transferred its remaining abilities to the Creators. As the All fa
 From that moment on, the All would never again be fully awake.
 
 And the universe continued on, unaware of what it had lost.
+
+<img src="https://github.com/user-attachments/assets/71073458-1825-475b-acdc-358f615ac33a" align="center" width="1024"/>
 
 ## Part III - The Era of Precursors
 
