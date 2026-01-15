@@ -127,6 +127,46 @@ And slowly, a new civilization began to awaken.
 
 <img src="https://github.com/user-attachments/assets/d160a6c7-b982-41e7-88a4-5ed3ec11b40c" align="center" width="1024"/>
 
+## Part IV - The Time of Turmoil
+
+Eventually, Korlon began to die.
+
+Its output shifted, its stability faltered, and the Precursors watched as their home system grew hostile to life. Their world overheated, oceans boiled away, and no technology they possessed could halt the process.
+
+In desperation, they turned to the Creators for help.
+
+But the Creators refused.
+
+They explained that the death of stars was essential. Without stellar death, life itself could not exist. Creation required destruction. This was the natural order.
+
+The Precursors rejected this answer.
+
+To them, it was proof that the universe was once again being allowed to die, star by star, just as the previous realm had. History was repeating itself.
+
+Believing they could succeed where others had failed, the Precursors attempted the unthinkable: to create their own entity, one capable of rivaling The All itself.
+
+Allies became enemies.
+
+The Creators judged the Precursors an existential threat. A civilization capable of shaping reality could destabilize the universe entirely. And so the purge began.
+
+Colony after colony was erased, leaving behind shattered planets and silent ruins.
+
+Knowing they could not win, the Precursors fled. They discovered how to tear open space-time, constructing a hidden refuge beyond the reach of the Creators.
+
+There, they began building an artificial world orbiting an artificial star, the birthplace of their final creation.
+
+But they were too late.
+
+The Creators manipulated entire stars into a perfect triangular alignment. Gamma-ray bursts scoured space, erasing nearly all traces of Precursor civilization.
+
+In their final moments, the Precursors launched probes in every direction, carrying the story of the universe for anyone still alive to hear.
+
+Enraged by the betrayal, the Creators vowed never again to allow a spacefaring species to rise unchecked. All known intelligent life was erased. Potential civilizations were culled before they could mature.
+
+New stars were placed as barriers and memorials. Worlds rich with simple life were encouraged, not to advance, but to distract.
+
+The Creators withdrew, waiting.
+
 ## Part V - The Period of Tranquility
 
 Intelligent life vanished from the regions surrounding The All.
