@@ -17,6 +17,8 @@
 
 Long before our realm of time and space was ever born, there existed another.
 
+<img src="https://github.com/user-attachments/assets/dfcbb6f3-e4c6-4af3-8f78-d8550e990859" align="right" width="500"/>
+
 It was an ancient universe, vast beyond measure and rich with intelligent life. Trillions of stars burned across its skies. Galaxies shimmered with living worlds, and civilizations rose beneath heavens filled with light. For countless ages, matter and life endured together in a fragile equilibrium.
 
 But no universe is eternal.
