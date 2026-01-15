@@ -15,7 +15,7 @@
 ## 🧠 Development & Policy
 - [Transparency & Asset Policy](Transparency-&-Asset-Policy)
 - [StarCrusher’s Archive](StarCrusher’s-Archive)
-- [The Chronicle of The All (Legacy Lore)]
+- [The Chronicle of The All (Legacy Lore)](The Chronicle of The All (Legacy Lore))
 
 ---
 
