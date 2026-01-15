@@ -47,21 +47,21 @@ At the dawn of the new universe, there existed only one thing that possessed bot
 
 A radiant orb of blinding white light.
 
-It burned brighter than the birth of the cosmos itself, standing apart from the expanding chaos as space surged outward and temperatures plummeted. As the universe took form, the Orb began its work.
+It burned brighter than the birth of the cosmos itself, standing apart from the expanding chaos as space surged outward and temperatures plummeted. As the universe took form, the All began its work.
 
-From raw energy, it forged the fundamental elements, the building blocks of matter, structure, and life. Yet despite its immense power, the Orb was intangible. It could not shape matter directly.
+From raw energy, it forged the fundamental elements, the building blocks of matter, structure, and life. Yet despite its immense power, the All was intangible. It could not shape matter directly.
 
-To overcome this limitation, it created the Creators, smaller reflections of itself encased within metallic shells, capable of manipulating matter with precision. The Orb would provide the energy; the Creators would give it form.
+To overcome this limitation, it created the Creators, smaller reflections of itself encased within metallic shells, capable of manipulating matter with precision. The All would provide the energy; the Creators would give it form.
 
-Alongside them arose the First Ones, the earliest sparks of intelligence born of the Orb’s influence. They wandered the forming cosmos, tending to its growth and balance.
+Alongside them arose the First Ones, the earliest sparks of intelligence born of the All’s influence. They wandered the forming cosmos, tending to its growth and balance.
 
 Over millions of years, matter gathered under the guidance of natural forces and careful intervention. The universe cooled. Structure emerged.
 
-As this happened, the Orb itself began to change.
+As this happened, the All itself began to change.
 
-Its brilliant white glow softened to yellow, then orange, and finally a deep and fading red. When space at last cleared into blackness, the Orb followed, dimming until it too became dark.
+Its brilliant white glow softened to yellow, then orange, and finally a deep and fading red. When space at last cleared into blackness, the All followed, dimming until it too became dark.
 
-For the Orb was not merely within the universe.
+For the All was not merely within the universe.
 
 It was the universe, given form.
 
@@ -69,17 +69,17 @@ Gravity drew vast clouds of hydrogen and helium into spinning nebulae. Nuclear f
 
 Stars lived and died, scattering heavier elements across space, material that would one day form planets, moons, and life itself.
 
-When the universe had stabilized, the Orb chose a resting place from which it could observe creation. Around it, a system of stars and worlds rich with life slowly emerged, carefully maintained across eons.
+When the universe had stabilized, the All chose a resting place from which it could observe creation. Around it, a system of stars and worlds rich with life slowly emerged, carefully maintained across eons.
 
 But no creation is perfect.
 
-As time passed, the Orb began to lose the energy required to stabilize the matter around it. Space near its presence started to unravel, threatening to erase everything it had helped bring into existence.
+As time passed, the All began to lose the energy required to stabilize the matter around it. Space near its presence started to unravel, threatening to erase everything it had helped bring into existence.
 
-In a final act of preservation, the Orb released its remaining power, forming a vast shroud of gas and dust to seal and protect its creation.
+In a final act of preservation, the All released its remaining power, forming a vast shroud of gas and dust to seal and protect its creation.
 
 Its influence waned.
 
-To endure, it transferred its remaining abilities to the Creators. The First Ones vanished as the Orb faded into dormancy.
+To endure, it transferred its remaining abilities to the Creators. The First Ones vanished as the All faded into dormancy.
 
 From that moment on, it would never again be fully awake.
 
@@ -87,7 +87,7 @@ And the universe continued on, unaware of what it had lost.
 
 ## Part III - The Era of Precursors
 
-With the Orb dormant, one of the Creators assumed the task of renewal.
+With the All dormant, one of the Creators assumed the task of renewal.
 
 Using the power entrusted to it, the Creator calculated countless possible futures and selected a single path. Around a yellow-white star, it formed a carefully balanced system, a cradle where life could grow under distant observation.
 
@@ -99,7 +99,7 @@ Their civilization expanded rapidly. They mastered interstellar travel, spread b
 
 Some planets were colonized and altered to suit their needs. Others were seeded with life, engineered to flourish under controlled conditions.
 
-In time, the Precursors encountered the spherical entities left behind by the Orb, the Creators. They were welcomed, and knowledge flowed freely between them.
+In time, the Precursors encountered the spherical entities left behind by the All, the Creators. They were welcomed, and knowledge flowed freely between them.
 
 From the Creators, the Precursors learned the truth of their universe: that a single entity had created and sustained it, and that this entity still existed in a dormant state.
 
