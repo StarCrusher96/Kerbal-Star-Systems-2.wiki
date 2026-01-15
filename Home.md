@@ -1,6 +1,6 @@
 # 📖 Welcome to the KSS2 Wiki
 
-> **Kerbal Star Systems 2 (KSS2)** is a massive interstellar expansion for *Kerbal Space Program* that brings entire new star systems, worlds, and frontiers to explore.  
+> **Kerbal Star Systems 2 (KSS2)** is a massive interstellar planet pack for Kerbal Space Program, where bold exploration, reckless engineering, and angry physics collide.
 > This wiki serves as the official documentation hub for everything related to KSS2, from installation and configuration to exploration and development insights.
 
 ---
