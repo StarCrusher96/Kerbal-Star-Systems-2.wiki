@@ -195,6 +195,7 @@ Far beyond Kerbin, in the silent dark, the dormant Creators wait.
 
 And only time, and the player, will decide whether history is destined to repeat once more
 
+<img src="https://github.com/user-attachments/assets/e5bb118e-dae4-4a29-942b-e8e198e2a4af" align="center" width="1000"/>
 
 ---
 
