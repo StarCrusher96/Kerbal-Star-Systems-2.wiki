@@ -1,6 +1,6 @@
 > Note on Canon & Continuity
 >
->The following text originates from the legacy lore of Kerbal Star Systems (KSS1).
+>The following text originates from [the legacy lore of Kerbal Star Systems](https://docs.google.com/document/d/1r70WBvPRGQ9AJOvn0XEQ0_-lurstmk7tBE-oMDp43xM/edit?tab=t.0) (KSS1).
 >
 >While KSS2 does not directly follow this narrative, many of its themes, ideas, and cosmic motifs draw inspiration from it. This archive exists as a reference to the conceptual roots of KSS. A mythological framework that helped shape the tone, mysteries, and long-term vision of the project.
 >
