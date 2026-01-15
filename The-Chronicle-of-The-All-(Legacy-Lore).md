@@ -131,6 +131,8 @@ And slowly, a new civilization began to awaken.
 
 Eventually, Korlon began to die.
 
+<img src="https://github.com/user-attachments/assets/8ef7a43d-e5b4-40e1-80ac-08f50b0d2f4d" align="right" width="500"/>
+
 Its output shifted, its stability faltered, and the Precursors watched as their home system grew hostile to life. Their world overheated, oceans boiled away, and no technology they possessed could halt the process.
 
 In desperation, they turned to the Creators for help.
@@ -192,3 +194,8 @@ And thus began a new era of exploration, and a new test for the universe itself.
 Far beyond Kerbin, in the silent dark, the dormant Creators wait.
 
 And only time, and the player, will decide whether history is destined to repeat once more
+
+
+---
+
+> Disclaimer: AI-generated images used for illustrative purposes only.
