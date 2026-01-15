@@ -1,10 +1,14 @@
-> Note on Canon & Continuity
+> ### Note on Canon & Continuity
 >
->The following text originates from [the legacy lore of Kerbal Star Systems](https://docs.google.com/document/d/1r70WBvPRGQ9AJOvn0XEQ0_-lurstmk7tBE-oMDp43xM/edit?tab=t.0) (KSS1).
->
->While KSS2 does not directly follow this narrative, many of its themes, ideas, and cosmic motifs draw inspiration from it. This archive exists as a reference to the conceptual roots of KSS. A mythological framework that helped shape the tone, mysteries, and long-term vision of the project.
->
->Consider this a foundational legend, not a strict historical record.
+> The following text originates from [the legacy lore of Kerbal Star Systems](https://docs.google.com/document/d/1r70WBvPRGQ9AJOvn0XEQ0_-lurstmk7tBE-oMDp43xM/edit?tab=t.0) (KSS1).
+> 
+> This narrative was originally developed in 2018 by StarCrusher96 and TheSpacePotato during early KSS development, at a time when multiple independent ideas and concepts existed without a unifying framework. The goal was to establish a consistent, overarching mythos that could connect those ideas into a coherent universe.
+> 
+> While KSS2 does not directly follow this storyline, many of its themes, ideas, and cosmic motifs draw inspiration from it. This archive exists as a reference to the conceptual roots of KSS, a mythological foundation that helped shape the project’s tone, mysteries, and long-term vision.
+> 
+> The text presented below is a more fluent, curated rewrite of the original document linked above, intended for archival and reference purposes.
+> 
+> Consider this a foundational legend, not a strict historical record.
 
 
 # The Chronicle of The All
