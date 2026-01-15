@@ -17,7 +17,7 @@
 
 Long before our realm of time and space was ever born, there existed another.
 
-<img src="https://github.com/user-attachments/assets/dfcbb6f3-e4c6-4af3-8f78-d8550e990859" align="right" width="500"/>
+<img src="https://github.com/user-attachments/assets/dfcbb6f3-e4c6-4af3-8f78-d8550e990859" align="right" width="512"/>
 
 It was an ancient universe, vast beyond measure and rich with intelligent life. Trillions of stars burned across its skies. Galaxies shimmered with living worlds, and civilizations rose beneath heavens filled with light. For countless ages, matter and life endured together in a fragile equilibrium.
 
@@ -95,7 +95,9 @@ From that moment on, the All would never again be fully awake.
 
 And the universe continued on, unaware of what it had lost.
 
-<img src="https://github.com/user-attachments/assets/71073458-1825-475b-acdc-358f615ac33a" align="center" width="1024"/>
+<p align="center">
+<img width="1024"/ src="https://github.com/user-attachments/assets/71073458-1825-475b-acdc-358f615ac33a" align="center" width="1024"/>
+</p>
 
 ## Part III - The Era of Precursors
 
@@ -125,13 +127,15 @@ A select few of these creatures were taught fragments of the universe’s true h
 
 And slowly, a new civilization began to awaken.
 
-<img src="https://github.com/user-attachments/assets/4a317dcb-b55a-4f84-89d0-f49c1c6df4ce" align="center" width="1024"/>
+<p align="center">
+<img width="1024"/ src="https://github.com/user-attachments/assets/4a317dcb-b55a-4f84-89d0-f49c1c6df4ce" align="center" width="1024"/>
+</p>
 
 ## Part IV - The Time of Turmoil
 
 Eventually, Korlon began to die.
 
-<img src="https://github.com/user-attachments/assets/8ef7a43d-e5b4-40e1-80ac-08f50b0d2f4d" align="right" width="500"/>
+<img src="https://github.com/user-attachments/assets/8ef7a43d-e5b4-40e1-80ac-08f50b0d2f4d" align="right" width="512"/>
 
 Its output shifted, its stability faltered, and the Precursors watched as their home system grew hostile to life. Their world overheated, oceans boiled away, and no technology they possessed could halt the process.
 
@@ -195,7 +199,10 @@ Far beyond Kerbin, in the silent dark, the dormant Creators wait.
 
 And only time, and the player, will decide whether history is destined to repeat once more
 
-<img src="https://github.com/user-attachments/assets/e5bb118e-dae4-4a29-942b-e8e198e2a4af" align="center" width="1000"/>
+
+<p align="center">
+<img width="1024"/ src= https://github.com/user-attachments/assets/e5bb118e-dae4-4a29-942b-e8e198e2a4af>
+</p>
 
 ---
 
