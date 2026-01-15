@@ -57,8 +57,6 @@ From raw energy, it forged the fundamental elements, the building blocks of matt
 
 To overcome this limitation, it created the Creators, smaller reflections of itself encased within metallic shells, capable of manipulating matter with precision. The All would provide the energy; the Creators would give it form.
 
-Alongside them arose the First Ones, the earliest sparks of intelligence born of the All’s influence. They wandered the forming cosmos, tending to its growth and balance.
-
 Over millions of years, matter gathered under the guidance of natural forces and careful intervention. The universe cooled. Structure emerged.
 
 As this happened, the All itself began to change.
