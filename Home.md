@@ -56,13 +56,3 @@ Find help, contribute, or connect with the KSS2 community.
 - [Support the Project on Patreon](https://www.patreon.com/c/StarCrusher96)
 
 > Community feedback helps shape the ongoing evolution of KSS2.
-
----
-
-## 🪐 About the Project
-
-KSS2 builds upon more than a decade of interstellar modding experience and world-building.  
-Every texture, planet, and system is designed by hand or created from licensed resources, reflecting the same care and ambition that define professional projects — but always as a labor of passion.
-
-> *KSS2: Explore the Infinite Beyond.*  
-> *A living interstellar project shaped by curiosity, science, and imagination.*
