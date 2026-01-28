@@ -7,9 +7,13 @@
 ---
 
 ## 🌌 Systems & Exploration
+- [Kerbol System](Kerbol-Outer-System-Formation-and-Architecture)
 - [Aethera System](Aethera-System)
 - [Nova Kirbani System](Nova-Kirbani-System-%7C-Alpha-Centauri)
-
+- [Kormin System]()
+- [Seereon System]()
+- [Orbel System]()
+- [Kerr System]()
 ---
 
 ## 🧠 Development & Policy
