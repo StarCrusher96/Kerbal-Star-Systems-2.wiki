@@ -1,6 +1,6 @@
 _KSS2 Interpretation_
 
-<img width="4500" height="1000" alt="JoolVoonNaalHypatBlen" src="https://github.com/user-attachments/assets/207d9a10-f558-4086-9eaa-5c18d70b2afa" />
+<img width="1625" height="750" alt="JoolVoonNaalHypatBlen" src="https://github.com/user-attachments/assets/207d9a10-f558-4086-9eaa-5c18d70b2afa" />
 
 ### Overview
 This version of the Kerbol System is built to **preserve a broadly Solar-like inner formation history** so the familiar inner worlds can exist without introducing new physics or special pleading. From there, we extend the same logic outward, where **giant-planet growth, migration, and late-stage instability** sculpt the outer system into something recognizably “stock,” but more dynamically structured.
