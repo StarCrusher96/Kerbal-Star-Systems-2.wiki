@@ -31,6 +31,8 @@ Beyond the snowline, ices increase solid mass dramatically. Growth accelerates, 
 **Role:** First outer gatekeeper  
 Jool forms early near the snowline as the first core to reach runaway gas accretion. While the gas disk is dense, aerodynamic and gravitational damping keep Jool **low-eccentricity**, allowing it to become a stable anchor for the outer system. As it grows, Jool clears nearby material and establishes strong resonance structure across the region.
 
+<img alt="Jool" src="https://github.com/user-attachments/assets/5593a493-9bc5-49f9-bec8-a7722355ef0e" />
+
 ### Blen
 **Role:** Trojan survivor world (Jool L5)  
 Blen begins as one of the large embryos that formed near Jool’s growth zone. During the gas-disk era, damping can stabilize co-orbital motion and allow rare captures into the **1:1 resonance**. Blen becomes trapped in Jool’s **L5 Trojan region**, trailing the giant by roughly 60 degrees along its orbit.
@@ -39,21 +41,29 @@ Large Trojans are uncommon in mature systems, but they are not forbidden. In thi
 
 **Result:** Blen does not occupy a new “planet lane.” It shares Jool’s orbital distance while remaining dynamically distinct and visually unique.
 
+<img alt="BlenWIP" src="https://github.com/user-attachments/assets/325f6593-033f-42f8-b10d-08b5109acd40" />
+
 ### Voon
 **Role:** Outer centerpiece giant and system sculptor  
 Voon forms farther out and reaches giant status later than Jool. As the gas disk thins, damping weakens, and the outer system enters a brief instability period involving scattering and resonance breaking among leftover embryos and growing giants. Voon emerges from this phase with **moderate eccentricity**, a signature of late-stage excitation.
 
 This eccentricity has an important architectural consequence: it helps explain why the region between Jool and Voon does not contain a neat sequence of mid-gap planets. Orbits in that zone are repeatedly perturbed and tend to be cleared unless protected by narrow resonance islands.
 
+<img alt="voon" src="https://github.com/user-attachments/assets/d8268660-56f3-423b-bbd1-571b76f6359e" />
+
 ### Naal
 **Role:** Stable ice-giant anchor  
 Naal forms in the colder outer disk where growth is slower and runaway gas accretion is less likely. Rather than becoming another Jupiter-class giant, Naal settles as an **ice giant**. By the time Naal’s orbit is established, the most violent scattering phase has largely passed, allowing it to retain **low eccentricity**.
+
+<img alt="Naal" src="https://github.com/user-attachments/assets/23a0183f-3fd7-41df-8065-d4d02dda6b4c" />
 
 ### Hypat
 **Role:** Scattered, detached outer planet (Planet Nine analogue)  
 Hypat is best explained as a survivor of the same late-stage instability that excited Voon and cleared much of the outer system’s leftover embryos. In this model, Hypat originally formed closer in, then experienced a strong scattering encounter that lifted it into a highly eccentric, distant orbit.
 
 Its orbit is “detached” in the sense that it spends most of its time far from the main planetary region, returning only briefly at periapsis before disappearing into deep space again.
+
+<img alt="hypat" src="https://github.com/user-attachments/assets/cf029bba-6aaa-4906-9168-aabfab4aae57" />
 
 ---
 
