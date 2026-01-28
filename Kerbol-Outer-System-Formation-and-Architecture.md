@@ -1,5 +1,7 @@
 _KSS2 Interpretation_
 
+<img width="4500" height="1000" alt="JoolVoonNaalHypatBlen" src="https://github.com/user-attachments/assets/207d9a10-f558-4086-9eaa-5c18d70b2afa" />
+
 ### Overview
 This version of the Kerbol System is built to **preserve a broadly Solar-like inner formation history** so the familiar inner worlds can exist without introducing new physics or special pleading. From there, we extend the same logic outward, where **giant-planet growth, migration, and late-stage instability** sculpt the outer system into something recognizably “stock,” but more dynamically structured.
 
@@ -86,3 +88,14 @@ Hypat’s origin implies a scattering phase that would also generate a broad det
 
 ### Design Intent
 Dwarf planets should make the player feel that Kerbol formed in a familiar way, but that its outer system experienced a stronger reshaping phase than our Solar System. They are best used to highlight the system’s structure, not to dilute it.
+
+---
+
+## Summary
+- The **inner system** forms in a broadly **Solar-like** way to preserve the stock Kerbol “feel.”
+- **Jool** forms early and stays low-e, becoming the first major gatekeeper.
+- **Blen** is a rare large embryo that survives as a **Jool L5 Trojan**, avoiding the need for a new mid-gap planet lane.
+- **Voon** forms later, retains moderate eccentricity, and helps **clear/sculpt** the region between the giants.
+- **Naal** settles as a calm outer **ice giant** in a stable lane beyond the two titans.
+- **Hypat** is the distant, eccentric outlier, a relic of the system’s late instability.
+- Future **dwarf planets** act as the system’s fossil record, naturally clustering in resonances, cold belts, and detached scattered populations.
