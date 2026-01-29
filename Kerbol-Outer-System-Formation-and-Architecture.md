@@ -1,6 +1,6 @@
 _KSS2 Interpretation_
 
-<img alt="JoolVoonNaalHypatBlen" src="https://github.com/user-attachments/assets/207d9a10-f558-4086-9eaa-5c18d70b2afa" />
+<img alt="JoolVoonNaalHypatBlen" src="https://github.com/user-attachments/assets/a9990fe2-6572-4d86-90d3-1f539c771252" />
 
 ### Overview
 This version of the Kerbol System is built to **preserve a broadly Solar-like inner formation history** so the familiar inner worlds can exist without introducing new physics or special pleading. From there, we extend the same logic outward, where **giant-planet growth, migration, and late-stage instability** sculpt the outer system into something recognizably “stock,” but more dynamically structured.
@@ -43,16 +43,14 @@ Large Trojans are uncommon in mature systems, but they are not forbidden. In thi
 
 <img alt="BlenWIP" src="https://github.com/user-attachments/assets/325f6593-033f-42f8-b10d-08b5109acd40" />
 
-### Voon
-**Role:** Outer centerpiece giant and system sculptor  
+### Voon 
 Voon forms farther out and reaches giant status later than Jool. As the gas disk thins, damping weakens, and the outer system enters a brief instability period involving scattering and resonance breaking among leftover embryos and growing giants. Voon emerges from this phase with **moderate eccentricity**, a signature of late-stage excitation.
 
 This eccentricity has an important architectural consequence: it helps explain why the region between Jool and Voon does not contain a neat sequence of mid-gap planets. Orbits in that zone are repeatedly perturbed and tend to be cleared unless protected by narrow resonance islands.
 
-<img alt="voon" src="https://github.com/user-attachments/assets/d8268660-56f3-423b-bbd1-571b76f6359e" />
+<img alt="voon" src="https://github.com/user-attachments/assets/20571c47-6025-4fb9-b86b-cbb7030dd46d" />
 
-### Naal
-**Role:** Stable ice-giant anchor  
+### Naal 
 Naal forms in the colder outer disk where growth is slower and runaway gas accretion is less likely. Rather than becoming another Jupiter-class giant, Naal settles as an **ice giant**. By the time Naal’s orbit is established, the most violent scattering phase has largely passed, allowing it to retain **low eccentricity**.
 
 <img alt="Naal" src="https://github.com/user-attachments/assets/23a0183f-3fd7-41df-8065-d4d02dda6b4c" />
