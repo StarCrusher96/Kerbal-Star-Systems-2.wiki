@@ -56,7 +56,6 @@ Naal forms in the colder outer disk where growth is slower and runaway gas accre
 <img alt="Naal" src="https://github.com/user-attachments/assets/23a0183f-3fd7-41df-8065-d4d02dda6b4c" />
 
 ### Hypat
-**Role:** Scattered, detached outer planet (Planet Nine analogue)  
 Hypat is best explained as a survivor of the same late-stage instability that excited Voon and cleared much of the outer system’s leftover embryos. In this model, Hypat originally formed closer in, then experienced a strong scattering encounter that lifted it into a highly eccentric, distant orbit.
 
 Its orbit is “detached” in the sense that it spends most of its time far from the main planetary region, returning only briefly at periapsis before disappearing into deep space again.
