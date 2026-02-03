@@ -59,7 +59,7 @@ Result:
 | Sigma Binary | [GitHub](https://github.com/Sigma88/Sigma-Binary) | Accurate binary celestial behavior |
 | Sigma HeatShifter | [GitHub](https://github.com/Sigma88/Sigma-HeatShifter) | Realistic atmospheric heating |
 | Sigma LoadingScreens | [GitHub](https://github.com/Sigma88/Sigma-LoadingScreens/releases/tag/v0.5.0) | Custom loading screens |
-| Sigma Replacements – SkyBox | [GitHub](https://github.com/Sigma88/Sigma-Replacements) | Custom skybox for deep-space environments |
+| Sigma Replacements – SkyBox | [GitHub](https://github.com/Sigma88/Sigma-Replacements/releases/tag/B_v0.5.1) | Custom skybox for deep-space environments |
 | Volumetric EVE (v5 only!) | [Patreon](https://www.patreon.com/c/blackrack/posts) | Volumetric clouds, auroras, geysers *(paid)* |
 | Scatterer | [GitHub](https://github.com/LGhassen/Scatterer/releases) | Atmospheres, ocean shaders, and light scattering |
 | Parallax Continued | [GitHub](https://github.com/Gameslinx/Parallax-Continued/releases/tag/1.0.1) | High-detail terrain and tessellation *(manual install required)* |
