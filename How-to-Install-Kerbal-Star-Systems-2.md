@@ -43,6 +43,7 @@ Result:
 | Dependency | Source | Purpose |
 |-------------|---------|---------|
 | Kopernicus | [GitHub](https://github.com/Kopernicus/Kopernicus/releases) | Required framework for custom planetary systems |
+| HarmonyKSP | [GitHub](https://github.com/KSPModdingLibs/HarmonyKSP/releases) | Required framework for custom planetary systems |
 | KSPTextureLoader | [GitHub](https://github.com/Phantomical/KSPTextureLoader/releases) | Optimizes texture loading and memory usage |
 | ModuleManager | [GitHub](https://github.com/sarbian/ModuleManager/releases) | Applies config patches at game load |
 | KopernicusExpansion-ER | [Github](https://github.com/VabienArt/KopernicusExpansion-Continueder/releases) | Enables wormholes and special FX |
