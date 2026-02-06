@@ -61,8 +61,8 @@ Result:
 | Sigma HeatShifter | [GitHub](https://github.com/Sigma88/Sigma-HeatShifter) | Realistic atmospheric heating |
 | Sigma LoadingScreens | [GitHub](https://github.com/Sigma88/Sigma-LoadingScreens/releases/tag/v0.5.0) | Custom loading screens |
 | Sigma Replacements – SkyBox | [GitHub](https://github.com/Sigma88/Sigma-Replacements/releases/tag/B_v0.5.1) | Custom skybox for deep-space environments |
-| Volumetric EVE (v5 only!) | Patreon | Volumetric clouds, auroras, geysers *(requires Scatterer)* |
-| Scatterer                | GitHub  | Atmospheres, ocean shaders, and light scattering *(used by Volumetric EVE)* |
+| Volumetric EVE (v5 only!) | [Patreon](https://www.patreon.com/c/blackrack/posts) | Volumetric clouds, auroras, geysers *(requires Scatterer)* |
+| Scatterer                | [GitHub](https://github.com/LGhassen/Scatterer/releases)  | Atmospheres, ocean shaders, and light scattering *(used by Volumetric EVE)* |
 
 * extra visual options
 
