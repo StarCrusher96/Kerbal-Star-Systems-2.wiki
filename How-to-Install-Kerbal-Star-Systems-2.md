@@ -42,9 +42,9 @@ Result:
 
 | Dependency | Source | Purpose |
 |-------------|---------|---------|
-| Kopernicus | [GitHub](https://github.com/Kopernicus/Kopernicus/releases) | Required for planets and stars |
-| ModularFlightIntegrator | Bundled with Kopernicus | Required dependency |
-| ModuleManager | Bundled with Kopernicus | Required dependency |
+| Kopernicus | [GitHub](https://github.com/Kopernicus/Kopernicus/releases) | Required framework for custom planetary systems |
+| KSPTextureLoader | [GitHub](https://github.com/Phantomical/KSPTextureLoader/releases) | Optimizes texture loading and memory usage |
+| ModuleManager | [GitHub](https://github.com/sarbian/ModuleManager/releases) | Applies config patches at game load |
 | KopernicusExpansion-ER | [Github](https://github.com/VabienArt/KopernicusExpansion-Continueder/releases) | Enables wormholes and special FX |
 | KSP Community Fixes | [Github](https://github.com/KSPModdingLibs/KSPCommunityFixes/releases) | Critical bugfix pack |
 | VertexMitchellNetravaliHeightMap | [Github](https://github.com/pkmniako/Kopernicus_VertexMitchellNetravaliHeightMap) | Advanced terrain detail |
