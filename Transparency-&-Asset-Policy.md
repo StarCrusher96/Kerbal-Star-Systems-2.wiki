@@ -13,6 +13,7 @@ KSS2 is a hobby project, but it is built with professional-grade practices and t
 **Tools and sources**
 
 - **Adobe Photoshop**: texture creation and refinement
+- **Generative AI (Photoshop)**: selective use for editing, cleanup, and visual iteration
 - **Substance Designer**: procedural materials  
 - **Grand Designer**, **Gaea**, **World Machine**: terrain generation  
 - **Unity + Kopernicus**: integration and testing  
