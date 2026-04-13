@@ -45,7 +45,7 @@ Result:
 | Kopernicus | [GitHub](https://github.com/Kopernicus/Kopernicus/releases) | Required framework for custom planetary systems |
 | HarmonyKSP | [GitHub](https://github.com/KSPModdingLibs/HarmonyKSP/releases) | Required framework for custom planetary systems |
 | KSPTextureLoader | [GitHub](https://github.com/Phantomical/KSPTextureLoader/releases) | Optimizes texture loading and memory usage |
-| ModuleManager | [GitHub](https://github.com/sarbian/ModuleManager/releases) | Applies config patches at game load |
+| ModuleManager | [KSP Forum](https://forum.kerbalspaceprogram.com/topic/50533-18x-112x-module-manager-423-july-03th-2023-fireworks-season/) | Applies config patches at game load |
 | KopernicusExpansion-ER | [Github](https://github.com/VabienArt/KopernicusExpansion-Continueder/releases) | Enables wormholes and special FX |
 | KSP Community Fixes | [Github](https://github.com/KSPModdingLibs/KSPCommunityFixes/releases) | Critical bugfix pack |
 | VertexMitchellNetravaliHeightMap | [Github](https://github.com/pkmniako/Kopernicus_VertexMitchellNetravaliHeightMap) | Advanced terrain detail |
