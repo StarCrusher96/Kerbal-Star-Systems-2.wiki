@@ -1,138 +1,333 @@
-> *Kerbal Star Systems 2 (KSS2) is developed with transparency, responsibility, and respect for the creative work of others.
-> This page explains how assets are produced, verified, and licensed, and the standards we uphold to protect integrity in the KSP modding community.
+# Transparency & Asset Policy
+
+> **Kerbal Star Systems 2 is a long-running hobby project built around original world design, responsible asset use, and clear licensing.**
+>
+> This page explains how assets are created, sourced, reviewed, attributed, and licensed, and how those standards have evolved alongside the project.
+
+KSS has existed in one form or another since **2015**. During that time, its tools, workflows, contributors, and visual standards have changed considerably.
+
+The principle behind the current project is much simpler:
+
+> **Every asset included in an official KSS2 release should have a known origin and a clear right to be there.**
 
 ---
 
-## 🧩 How We Build KSS2
+## 🧩 How KSS2 Is Built
 
-Everything in KSS2 (textures, models, heightmaps, and visual effects) is original, properly licensed, or purchased from legitimate sources.
-No unlicensed or unreviewed AI-generated assets are used in final releases.
+KSS2 combines traditional digital artwork, procedural generation, simulation tools, licensed resources, and selective AI-assisted workflows.
 
-KSS2 is a hobby project, but it is built with professional-grade practices and tools to keep the universe coherent, believable, and consistent.
+There is rarely a single tool behind a finished planet.
 
-**Tools and sources**
+A world may begin as a terrain concept, move through procedural generation, be repainted and restructured in Photoshop, tested in Unity and Kopernicus, receive several generations of cloud and atmospheric work, and then return to the drawing board because something that looked excellent from orbit turned out to be remarkably boring at 2,000 metres altitude.
 
-- **Adobe Photoshop**: texture creation and refinement
-- **Generative AI (Photoshop)**: selective use for editing, cleanup, and visual iteration
-- **Substance Designer**: procedural materials  
-- **Grand Designer**, **Gaea**, **World Machine**: terrain generation  
-- **Unity + Kopernicus**: integration and testing  
-- **Licensed assets**: selected 3D models and textures legally purchased from verified marketplaces such as CGTrader, Sketchfab, and TextureHaven
+Typical tools include:
 
-Every release is reviewed internally to confirm that all content is legitimate, original, and visually consistent.
+- **Adobe Photoshop** — texture painting, compositing, colour work, cleanup, and final refinement
+- **Substance Designer** — procedural materials and texture development
+- **Gaea, World Machine & Grand Designer** — terrain generation and planetary map development
+- **Unity** — visual development, integration, and testing
+- **Kopernicus** — implementation within Kerbal Space Program
+- **EVE & Scatterer** — atmospheric, cloud, lighting, and environmental presentation
+- **AI-assisted tools** — selective ideation, editing, cleanup, extension, and intermediate visual work
 
----
+The final result is always directed, assembled, reviewed, and integrated by the people working on the project.
 
-## 🛒 Purchased and Licensed Assets
-
-KSS2 includes a limited number of professionally licensed or purchased assets to reach the desired level of detail efficiently.
-These assets are used under valid commercial or extended-use licenses and are then customized to match KSS2’s artistic direction.
-
-> Examples include generic rock formations, plants, terrain bases, and decals that are re-textured and integrated into the larger design pipeline.
-
-Even as a community-driven project, KSS2 treats licensing and attribution with the seriousness expected in professional work.
-That mindset has helped define a quality standard that many later mods have followed.
+**Tools support the process. Art direction defines the world.**
 
 ---
 
-## 📜 License
+## 🎨 Original KSS2 Assets
 
-**Creative Commons BY-NC-ND 4.0**  
-[Read the full license →](https://creativecommons.org/licenses/by-nc-nd/4.0/)
+Most of KSS2's planetary identity is created specifically for the project.
 
-| You May | You May Not |
-|----------|--------------|
-| ✅ Share non-commercially with credit | ❌ Re-upload, remix, or modify any part of the mod |
-| ✅ Showcase or review publicly | ❌ Extract or reuse models, textures, or configs |
-| ✅ Use KSS2 in private saves and videos | ❌ Include KSS2 assets in other projects without explicit permission |
+This includes material such as:
 
----
+- planetary colour maps;
+- heightmaps;
+- normal maps;
+- cloud textures;
+- terrain masks;
+- environmental textures;
+- visual effects;
+- selected models;
+- planetary layouts and system designs.
 
-## 🔍 Asset Review and Corrections
+Original visual assets explicitly marked **All Rights Reserved** remain the property of **StarCrusher96**.
 
-During development in 2025, a few experimental textures in KSS2 were found to include small snippets from external materials used temporarily during testing.
-The inclusion was accidental and limited to early iterations. Once identified, we acted immediately and transparently:
+They may not be extracted, repackaged, redistributed, converted, or reused in another project without permission.
 
-- Identified all affected assets  
-- Removed or remade them from scratch  
-- Re-reviewed the entire texture library for compliance  
-
-A few isolated cases in older projects were handled in the same responsible way when discovered. Some claims have suggested otherwise, but transparency has always been our approach. Each incident became an opportunity to strengthen our internal review process and raise expectations for how mod content should be managed. We also encourage other mod teams to uphold similar standards of transparency and responsibility within the community.
-Mistakes happen, but how they are handled defines professionalism.  
-Our response was swift, transparent, and rooted in respect for both our own work and the wider creative community.
-
-Mistakes happen. What matters is how they are handled.
-Our response was swift, transparent, and rooted in respect for both our own work and the wider creative community.
-
-We’ve learned that accountability speaks louder than online noise.
-Real progress in the modding scene comes from integrity and collaboration, not hostility.
-
-Since then, KSS2 has implemented a formal verification process for every texture, model, and visual element before release, ensuring that each build is clean, compliant, and original.
-
-> These standards are now part of KSS2’s identity.  
-> We believe accountability and openness should be the norm, even in hobby-driven projects.
+> **Credit does not replace permission.**
 
 ---
 
-## 🧠 On Tools and AI-Assisted Workflows
+## 🛒 Purchased & Third-Party Assets
 
-Procedural or AI-assisted tools such as Photoshop Generative Fill, Substance graphs, or Grand Designer are used only to speed up creative workflows, never to mass-produce content.
-All final results are artist-directed, manually refined, and reviewed before integration.
+Not every supporting asset needs to be created from nothing.
 
-Some visual elements, such as loading screens, are initially generated with the assistance of AI tools and subsequently edited, refined, and finalized in Photoshop to meet KSS2’s artistic and technical standards.
-These tools are used under paid, licensed plans, and their output is treated strictly as a starting point rather than a finished asset.
+KSS2 may occasionally use commercially purchased or otherwise licensed third-party resources where doing so is both legally permitted and sensible for production.
 
-> KSS2 contains no AI-dumped or unlicensed assets.  
-> Every world, material, and texture is intentionally designed and finished by hand.
+Examples may include:
 
----
+- generic rock formations;
+- vegetation;
+- terrain resources;
+- decals;
+- base meshes;
+- supporting environmental assets.
 
-## 🤖 On the Broader Context of AI Usage
+These resources are only used when their licence allows the intended use within KSS2.
 
-AI-assisted systems are now deeply integrated into modern creative and technical workflows, including communication platforms, social media, image processing, and development tools.
-In this environment, the responsible use of paid, licensed generative AI tools should not be treated as inherently unethical or illegitimate.
+They may subsequently be retextured, recoloured, optimized, adjusted, or integrated into larger environments to fit the project's visual direction.
 
-What matters is how such tools are used: transparently, within license terms, and as part of a human-directed creative process rather than as a shortcut to mass production or asset dumping.
+Their inclusion in KSS2 does **not** transfer ownership of the original asset to StarCrusher96 or the KSS2 project.
 
-KSS2’s approach reflects this distinction. AI-assisted tools are used as workflow accelerators, not replacements for authorship, craftsmanship, or artistic intent.
-
-> Ethical concerns arise from misuse, lack of attribution, or unlicensed distribution, not from the presence of AI itself.
-
----
-
-## 🛈 Absence on CKAN
-
-KSS2 is not currently distributed via CKAN due to a combination of past experience and technical considerations.
-
-In the past, I had difficult interactions with CKAN moderation and dispute handling. Similar situations involving other mods were often resolved quietly, while matters related to KSS2 escalated publicly and ultimately resulted in my removal from the platform. These experiences reduced my confidence in CKAN as a fair and reliable distribution channel for this project.
-
-In addition, large-scale planet mods like KSS2 are inherently complex. They depend on tightly coupled dependencies, strict version alignment, and precise installation order, which does not always align well with CKAN’s automated model. Over time, we observed that many reported issues originated from CKAN-related installation behavior rather than from KSS2 itself, requiring significant support effort without improving the mod.
-
-For these reasons, KSS2 is currently distributed via manual installation only, and support is provided exclusively for manual installs.
-
-That said, we are exploring what would be required to bring KSS2 to CKAN in the future. This would involve substantial work and long-term maintenance, and there is no confirmed timeline.
+The original creator's licence and ownership remain applicable.
 
 ---
 
-## 💬 Communication and Conduct
+## 🧠 AI-Assisted Workflows
 
-We welcome constructive dialogue and collaboration.  
-For questions about asset origins or licensing, contact:
+KSS2 uses generative and AI-assisted tools in limited parts of its workflow.
 
-- **GitHub Issues:** [Open a Discussion](https://github.com/StarCrusher96/Kerbal-Star-Systems-2/issues)  
-- **Discord:** [Join the Community](https://discord.com/invite/8mKywDaujE)
+We do not hide that.
 
-Open communication resolves issues, hostility does not.  
-We engage respectfully, even when others choose not to, because leading by example matters more than winning arguments.
+Tools such as **Adobe Photoshop Generative Fill** and other licensed generative services may be used for:
 
-KSS2 is a passion project built in personal time. We do this out of curiosity and love for KSP, not for profit, yet we still hold ourselves to the same ethical and creative standards expected of professional work.
+- early visual experimentation;
+- concept development;
+- cleanup;
+- extending or repairing intermediate artwork;
+- generating elements that are later substantially edited;
+- selected loading-screen or promotional artwork.
+
+AI-assisted output is treated as **working material**, not automatically as a finished asset.
+
+Planetary geography, system architecture, composition, colour direction, implementation, refinement, and final artistic decisions remain human-directed.
+
+KSS2 does not use a workflow based on bulk-generating planets and publishing the results unchanged.
+
+### Why disclose this?
+
+Because transparency is more useful than pretending modern creative tools do not exist.
+
+What matters to the project is whether:
+
+- the material is legally usable;
+- its origin is understood;
+- the final result has been reviewed;
+- third-party work is identified where required;
+- the finished asset meets the artistic and technical standards of KSS2.
+
+Those principles apply whether the workflow involves Photoshop, procedural generation, AI assistance, hand painting, or a combination of all four.
 
 ---
 
-## 🌌 Our Philosophy
+## 🔍 Asset Review
 
-> *KSS2 exists to inspire curiosity and creativity through scientifically grounded imagination.*  
-> Every system, planet, and visual effect represents years of experimentation and learning.
+The current release workflow includes a basic provenance check for visual material before it becomes part of an official build.
 
-We are proud to have helped shape the benchmark for interstellar world-building in KSP, not by claiming perfection, but by improving constantly and taking responsibility when it counts.
-KSS2 remains a hobby project built with the care and integrity of professional work, proving that passion and accountability can coexist.
+For each asset, the relevant questions are:
+
+### Where did it come from?
+
+Was it:
+
+- created specifically for KSS2;
+- generated through an internal procedural workflow;
+- commercially purchased;
+- contributed by another creator;
+- derived from material whose licence permits that use?
+
+### What licence applies?
+
+The terms attached to the source material must be compatible with its intended use and distribution.
+
+### Is attribution required?
+
+Where credit or attribution is required, it should be preserved or documented appropriately.
+
+### Is it actually a release asset?
+
+Temporary references, experiments, test material, and development resources should not automatically become part of a public release.
+
+That distinction sounds obvious.
+
+Large creative projects have a habit of making obvious distinctions less obvious after several years of folders named `final`, `final2`, and `final_REAL`.
+
+---
+
+## 🔧 The 2025 Asset Correction
+
+During development in **2025**, several experimental KSS2 textures were found to contain elements originating from external material whose licensing requirements had not been correctly carried through into the finished assets.
+
+That was a genuine provenance and licensing issue.
+
+Once the affected material was identified:
+
+- the relevant assets were removed;
+- affected textures were replaced or rebuilt;
+- the wider texture library was reviewed;
+- asset handling and verification procedures were strengthened.
+
+The affected material was not retained as part of the intended long-term KSS2 visual library.
+
+There is little value in pretending that a project developed over many years can never contain a mistake.
+
+What matters is whether an identifiable problem is acknowledged, corrected, and used to improve the process that allowed it to happen.
+
+The current asset policy is partly the result of that experience.
+
+> **A correction is not something to hide. It is something to learn from.**
+
+---
+
+# 📜 Licensing & Asset Boundaries
+
+KSS2 uses **component-specific licensing**.
+
+> [!IMPORTANT]
+> **There is no single licence covering every part of KSS2.**
+>
+> The licence attached to a specific file or asset always takes precedence.
+
+| Component | Licence | Reuse |
+| :--- | :--- | :--- |
+| 🎨 **Planet textures** | **All Rights Reserved** | ❌ Permission required |
+| 🗺️ **Heightmaps & normal maps** | **All Rights Reserved** | ❌ Permission required |
+| ☁️ **Cloud & volumetric textures** | **All Rights Reserved** | ❌ Permission required |
+| 🧊 **Original models & visual assets** | **All Rights Reserved** | ❌ Permission required |
+| ⚙️ **Other KSS2 files, unless explicitly stated otherwise** | **CC BY-NC-ND 4.0** | ✅ Unmodified, non-commercial redistribution with attribution |
+| 🧩 **Third-party material** | **Original licence** | Follow the original author's terms |
+
+---
+
+## 🎨 All Rights Reserved Assets
+
+Original KSS2 visual assets marked **All Rights Reserved** may not be:
+
+- extracted or ripped from the project;
+- redistributed separately or as part of another package;
+- converted for use in another mod, game, or project;
+- modified and publicly released as derivative visual assets;
+- incorporated into another asset library or compilation.
+
+If you want to use one of these assets elsewhere, permission can be requested from **StarCrusher96**.
+
+---
+
+## ⚙️ CC BY-NC-ND 4.0 Material
+
+Other KSS2 files are licensed under **CC BY-NC-ND 4.0 unless explicitly stated otherwise**.
+
+Material covered by this licence may generally be redistributed:
+
+- **unchanged**;
+- **non-commercially**;
+- with **appropriate attribution**;
+- while preserving the applicable licence information.
+
+Modified or adapted versions may not be publicly distributed under the licence.
+
+**[Read CC BY-NC-ND 4.0 →](https://creativecommons.org/licenses/by-nc-nd/4.0/)**
+
+---
+
+## ✅ Quick Reference
+
+### You may
+
+- ✅ create screenshots, videos, streams, reviews, and other media featuring KSS2;
+- ✅ link directly to the official repository and releases;
+- ✅ redistribute files where their specific licence permits it;
+- ✅ create private modifications for personal use;
+- ✅ ask for permission to reuse original KSS2 assets elsewhere.
+
+### You may not
+
+- ❌ reuse KSS2 visual assets in another project without permission;
+- ❌ redistribute modified versions of CC BY-NC-ND material;
+- ❌ present KSS2 assets or official files as your own work;
+- ❌ remove required attribution, copyright, or licence notices;
+- ❌ assume that permission applying to one component automatically applies to the rest of the project.
+
+---
+
+# 🧩 Unofficial Patches & Modifications
+
+Community-made compatibility patches, alternate homeworld configurations, custom setups, and other third-party modifications may exist provided that they respect the licences of the files and assets involved.
+
+They are, however, separate from the official project.
+
+> [!WARNING]
+> **UNOFFICIAL MODIFICATIONS ARE NOT SUPPORTED BY KSS2**
+
+If you use an unofficial patch or modify KSS2 yourself:
+
+- support for those changes belongs primarily with the third-party author;
+- issues caused by altered files should not be reported as confirmed KSS2 bugs;
+- maintainers may ask you to reproduce the issue on an unmodified installation before investigating it.
+
+This keeps community experimentation possible without making the official project responsible for every configuration built around it.
+
+---
+
+# 👥 Community Contributions
+
+KSS2 has never been built entirely in isolation.
+
+Contributors, testers, technical collaborators, and long-term community members have helped shape different parts of the project throughout its history.
+
+Work contributed by another creator remains their work unless ownership has explicitly been transferred.
+
+Where outside material becomes part of KSS2, the project aims to document:
+
+- authorship;
+- permission;
+- applicable licence;
+- attribution requirements.
+
+Long-term collaborators and contributors are credited in the project documentation and README where appropriate.
+
+---
+
+# 🔎 Reporting an Asset Concern
+
+If you believe material included in KSS2 has:
+
+- incorrect attribution;
+- unclear provenance;
+- incompatible licensing;
+- or another legitimate rights issue;
+
+please contact the project directly.
+
+- **GitHub:** [Open an issue](https://github.com/StarCrusher96/Kerbal-Star-Systems-2/issues)
+- **Discord:** [Join the KSS2 Community](https://discord.com/invite/8mKywDaujE)
+
+Where possible, include enough information to identify both the KSS2 asset and the suspected source material.
+
+Good-faith reports will be reviewed.
+
+If an asset is found to be inappropriate for distribution, it can be removed, replaced, or corrected.
+
+---
+
+# 🌌 Project Philosophy
+
+KSS2 is not a company or commercial game studio.
+It is a personal project developed largely in free time by people who care about planetary design, astronomy, worldbuilding, and Kerbal Space Program.
+That does not remove the responsibility to respect the work of other creators.
+It does mean that the standard should be realistic and sustainable rather than pretending hobby development can operate like a corporate production pipeline.
+For KSS2, that standard is:
+> **Create carefully. Know where the material comes from. Credit people where required. Correct mistakes when they appear. Keep improving the work.**
+That philosophy applies to the planets, the code, the assets, and the way the project develops over time.
+
+---
+
+<p align="center">
+  <strong>ORIGINAL WORLDS · CLEAR PROVENANCE · RESPONSIBLE DEVELOPMENT</strong>
+</p>
+
+<p align="center">
+  <i>Built beyond Kerbol since 2015.</i>
+</p>
