@@ -1,5 +1,3 @@
-# Transparency & Asset Policy
-
 > **Kerbal Star Systems 2 is a long-running hobby project built around original world design, responsible asset use, and clear licensing.**
 >
 > This page explains how assets are created, sourced, reviewed, attributed, and licensed, and how those standards have evolved alongside the project.
